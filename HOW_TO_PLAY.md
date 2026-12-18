@@ -8,6 +8,13 @@ CoverPursuit и эталон `VoyagerCoverTest` **не** меняются.
 `D:\PROJECT\VoyagerCoverWork\VoyagerCoverWork.uproject` → UE 5.9  
 Карта: `/Game/Voyager/Demo/Levels/LevelCover` → Play
 
+## Локация
+
+Две крыши зданий и мост между ними:
+- игрок появляется на крыше **A** (`PlayerStart`)
+- крупный враг — на крыше **B** (`BP_GiantPursuer`)
+- перейти с одной крыши на другую можно по мосту
+
 ## Персонаж по умолчанию
 
 **Белый классический UE4 mannequin:**
