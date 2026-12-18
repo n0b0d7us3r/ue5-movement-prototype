@@ -48,7 +48,9 @@ def spawn_cube(label, loc, scale, folder="Rooftops"):
     actor.set_actor_scale3d(scale)
     try:
         smc.set_collision_enabled(unreal.CollisionEnabled.QUERY_AND_PHYSICS)
-        smc.set_collision_profile_name("BlockAll")
+        # WorldDynamic: cover traces look for WorldStatic, so these blocks are not cover.
+        smc.set_collision_profile_name("BlockAllDynamic")
+        smc.set_collision_object_type(unreal.CollisionChannel.ECC_WORLD_DYNAMIC)
     except Exception as e:
         R["errors"].append("collision %s: %s" % (label, e))
     try:
@@ -78,7 +80,7 @@ removed = 0
 for a in list(eas.get_all_level_actors()):
     cn = a.get_class().get_name()
     lbl = a.get_actor_label()
-    if cn in KEEP_CLASSES or lbl.startswith("Roof") or lbl.startswith("Bridge") or lbl.startswith("Bldg"):
+    if cn in KEEP_CLASSES or lbl.startswith(("Roof", "Bridge", "Bldg", "Cover", "Invis_")):
         continue
     # keep nothing else from the old street arena
     try:
@@ -134,6 +136,11 @@ for tag, cx, cy in (("A", A_CX, A_CY), ("B", B_CX, B_CY)):
                    unreal.Vector(cx - half, cy - (gap / 2.0 + side / 2.0), ROOF_Z + PARAPET_H / 2.0),
                    scale_for(PARAPET_T, side, PARAPET_H))
 
+for a in list(eas.get_all_level_actors()):
+    if a.get_actor_label() in ("Bridge_RailN", "Bridge_RailS"):
+        eas.destroy_actor(a)
+        log("Removed " + a.get_actor_label())
+
 # Bridge between inner roof edges
 a_edge = A_CX + (BUILD_XY + 40.0) / 2.0
 b_edge = B_CX - (BUILD_XY + 40.0) / 2.0
@@ -142,13 +149,20 @@ bridge_cx = (a_edge + b_edge) / 2.0
 spawn_cube("Bridge_Deck",
            unreal.Vector(bridge_cx, A_CY, ROOF_Z - BRIDGE_T / 2.0),
            scale_for(bridge_len, BRIDGE_W, BRIDGE_T))
-# bridge rails
-spawn_cube("Bridge_RailN",
-           unreal.Vector(bridge_cx, A_CY + BRIDGE_W / 2.0, ROOF_Z + PARAPET_H / 2.0),
-           scale_for(bridge_len, PARAPET_T, PARAPET_H))
-spawn_cube("Bridge_RailS",
-           unreal.Vector(bridge_cx, A_CY - BRIDGE_W / 2.0, ROOF_Z + PARAPET_H / 2.0),
-           scale_for(bridge_len, PARAPET_T, PARAPET_H))
+# no visible bridge curbs; invisible walls keep the player from falling
+invis_h = 220.0
+for label, y in (("Invis_BridgeN", A_CY + BRIDGE_W / 2.0), ("Invis_BridgeS", A_CY - BRIDGE_W / 2.0)):
+    wall = spawn_cube(label,
+                      unreal.Vector(bridge_cx, y, ROOF_Z + invis_h / 2.0),
+                      scale_for(bridge_len, PARAPET_T, invis_h),
+                      folder="InvisibleWalls")
+    if wall:
+        smc = wall.static_mesh_component if hasattr(wall, "static_mesh_component") else wall.get_component_by_class(unreal.StaticMeshComponent)
+        smc.set_collision_profile_name("InvisibleWallDynamic")
+        smc.set_collision_object_type(unreal.CollisionChannel.ECC_WORLD_DYNAMIC)
+        smc.set_visibility(False, True)
+        smc.set_hidden_in_game(True)
+        wall.set_actor_hidden_in_game(True)
 log("Bridge from x=%.0f to x=%.0f len=%.0f" % (a_edge, b_edge, bridge_len))
 
 # Apply metal material if found
@@ -242,7 +256,7 @@ unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
 labels = []
 for a in eas.get_all_level_actors():
     labels.append(a.get_actor_label())
-need = ["BldgA_Body", "BldgB_Body", "RoofA_Deck", "RoofB_Deck", "Bridge_Deck", "Bridge_RailN", "Bridge_RailS"]
+need = ["BldgA_Body", "BldgB_Body", "RoofA_Deck", "RoofB_Deck", "Bridge_Deck", "Invis_BridgeN", "Invis_BridgeS"]
 missing = [n for n in need if n not in labels]
 R["verify"]["missing"] = missing
 R["verify"]["roof_count"] = sum(1 for n in labels if n.startswith("Roof") or n.startswith("Bldg") or n.startswith("Bridge"))
