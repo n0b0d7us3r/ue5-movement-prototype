@@ -1,0 +1,76 @@
+{
+  "steps": [
+    "Created BP via create_blueprint_asset_with_parent: /Game/Voyager/Blueprints/Characters/BP_GiantPursuer -> <Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer' (0x0000017A7D7F4800) Class 'Blueprint'>",
+    "Created BP via create_blueprint_asset_with_parent: /Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI -> <Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI' (0x0000017A9FBA1800) Class 'Blueprint'>",
+    "Set AnimClass=AnimBP_Soldier",
+    "Set AIControllerClass=BP_GiantPursuerAI",
+    "AI EventGraph=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph' (0x0000017A7B90C480) Class 'EdGraph'>",
+    "Saved character+AI BPs",
+    "Found nav actor: NavMesh (NavMeshBoundsVolume)",
+    "Found nav actor: RecastNavMesh0 (RecastNavMesh)",
+    "Saved LevelCover"
+  ],
+  "errors": [
+    "graph build:\nTraceback (most recent call last):\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/create_giant_pursuer.py\", line 257, in <module>\n    tick = add_node(ai_graph, \"Event Tick\", 0, 0)\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/create_giant_pursuer.py\", line 66, in add_node\n    raise RuntimeError(\"No palette match for %r\" % query)\nRuntimeError: No palette match for 'Event Tick'\n",
+    "spawn_actor_from_object returned None"
+  ],
+  "pins": {},
+  "palette_counts": {
+    "Event Tick": 0,
+    "Event BeginPlay": 0,
+    "Get Player Pawn": 1,
+    "Simple Move to Actor": 1,
+    "AI MoveTo": 2,
+    "Move to Actor": 8,
+    "Get Controlled Pawn": 1,
+    "Delay": 134,
+    "Branch": 34,
+    "Is Valid": 66
+  },
+  "palette_samples": {
+    "Event Tick": [],
+    "Event BeginPlay": [],
+    "Get Player Pawn": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFC580) {reference: \"GameplayStatics.GetPlayerPaw"
+    ],
+    "Simple Move to Actor": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFCE00) {reference: \"AIBlueprintHelperLibrary.Sim"
+    ],
+    "AI MoveTo": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFCEC0) {reference: \"AITask_MoveTo.AIMoveTo\", pal",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFC4C0) {reference: \"|AIMoveTo\", palette_name: NS"
+    ],
+    "Move to Actor": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFCB40) {reference: \"self.MoveToActor\", palette_n",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFC840) {reference: \"AIBlueprintHelperLibrary.Sim",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFC7C0) {reference: \"add AbilityTask_ApplyRootMot",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFCA40) {reference: \"add AbilityTask_ApplyRootMot",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFC700) {reference: \"remove AbilityTask_ApplyRoot"
+    ],
+    "Get Controlled Pawn": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFCF40) {reference: \"self.K2_GetPawn\", palette_na"
+    ],
+    "Delay": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFD040) {reference: \"KismetSystemLibrary.Delay\", ",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFD1C0) {reference: \"KismetSystemLibrary.DelayUnt",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFD2C0) {reference: \"KismetSystemLibrary.DelayUnt",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFD440) {reference: \"add GameplayTask_WaitDelay.O",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC5CFD400) {reference: \"add GameplayTask_WaitDelay.O"
+    ],
+    "Branch": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017ABEADF100) {reference: \"break RigVMFunction_ControlF",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017ABEADFB80) {reference: \"break MovieGraphBranch\", pal",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017ABEADC840) {reference: \"make RigVMFunction_ControlFl",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017ABEADC540) {reference: \"make MovieGraphBranch\", pale",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017ABEADA6C0) {reference: \"setmembers RigVMFunction_Con"
+    ],
+    "Is Valid": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC29A1E80) {reference: \"SharedImageConstRefBlueprint",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC2826E00) {reference: \"NavigationPath.IsValid\", pal",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC2825680) {reference: \"KismetSystemLibrary.IsValid\"",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC2825BC0) {reference: \"AnimationAttributeIdentifier",
+      "<Struct 'BlueprintNodeReferenceMatch' (0x0000017AC2825440) {reference: \"AnimationCurveIdentifierExte"
+    ]
+  },
+  "has_nav": true
+}

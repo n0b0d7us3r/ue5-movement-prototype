@@ -1,0 +1,63 @@
+{
+  "steps": [
+    "Broke 2 linked pins on BP_ActionCover::PlaySound2D",
+    "Broke 2 linked pins on BP_ActionCover::PlaySound2D",
+    "Broke 2 linked pins on BP_ActionCover::PlaySound2D",
+    "Broke 2 linked pins on BP_ActionCover::PlaySound2D",
+    "Muted 4 PlaySound2D in BP_ActionCover saved=True",
+    "Broke 2 linked pins on BP_MainCharCoverParent::PlaySound2D",
+    "Muted 1 PlaySound2D in BP_MainCharCoverParent saved=True",
+    "Speed 140.0->161.0 Rate 0.55->0.6325",
+    "set use_rvo_avoidance=True",
+    "set avoidance_consideration_radius=400.0",
+    "set avoidance_weight=0.5",
+    "Anim SingleNode walk rate=0.6325",
+    "Broke 1 linked pins on GetActorForwardVector",
+    "Broke 3 linked pins on Add Actor World Rotation",
+    "Broke 1 linked pins on MakeRotator",
+    "Broke 1 linked pins on float * float",
+    "Reset Tick: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+    "ctrl=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_0' (0x000001DC1A113A80) Class 'K2Node_CallFunction'> gpp=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_1' (0x000001DC1A114800) Class 'K2Node_CallFunction'> move=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_2' (0x000001DC1A114B00) Class 'K2Node_CallFunction'>",
+    "ctrl pins=['self', 'ReturnValue']",
+    "gpp pins=['PlayerIndex', 'ReturnValue']",
+    "move pins=['execute', 'Controller', 'Goal', 'then']",
+    "connect tick->move -> True",
+    "connect ctrl->move -> True",
+    "connect pawn->goal -> True",
+    "set PlayerIndex=0",
+    "Pursuer compile=True saved=True",
+    "Tick -> ['SimpleMoveToActor']",
+    "Respawned pursuer at <Struct 'Vector' (0x000001DBBB259DC8) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "PASS=True chase=True speed=True rate=True sfx=True nav=True"
+  ],
+  "errors": [],
+  "verify": {
+    "nav": [
+      {
+        "r": 35.0,
+        "h": 144.0
+      }
+    ],
+    "speed": 161.0,
+    "rate": 0.6324999928474426,
+    "anim": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+    "orient": true,
+    "ai": "<Object '/Script/AIModule.AIController' (0x00007FF37EBAF6B0) Class 'Class'>",
+    "sfx_count": 5,
+    "rvo": true
+  },
+  "sfx_broken": [
+    "/Game/Voyager/Blueprints/Actions/ChildClasses/BP_ActionCover.BP_ActionCover:CoverDirectionEnumChanged.K2Node_CallFunction_6",
+    "/Game/Voyager/Blueprints/Actions/ChildClasses/BP_ActionCover.BP_ActionCover:EventGraph.K2Node_CallFunction_66",
+    "/Game/Voyager/Blueprints/Actions/ChildClasses/BP_ActionCover.BP_ActionCover:ExecuteUbergraph_BP_ActionCover.K2Node_CallFunction_66",
+    "/Game/Voyager/Blueprints/Actions/ChildClasses/BP_ActionCover.BP_ActionCover:CoverDirectionEnumChanged_MERGED.K2Node_CallFunction_6",
+    "/Game/Voyager/Blueprints/Characters/BP_MainCharCoverParent.BP_MainCharCoverParent:EventGraph.K2Node_CallFunction_15"
+  ],
+  "chase": {
+    "tick_targets": [
+      "SimpleMoveToActor"
+    ]
+  },
+  "pass": true
+}

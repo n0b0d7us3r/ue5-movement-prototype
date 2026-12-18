@@ -1,0 +1,39 @@
+{
+  "steps": [
+    "Tick \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick -> []",
+    "Tick \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick -> ['Add Actor World Rotation']",
+    "Saved=True",
+    "After: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick -> []",
+    "After: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick -> ['Add Actor World Rotation']",
+    "PASS=True"
+  ],
+  "errors": [],
+  "ticks": [
+    {
+      "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_2",
+      "targets": []
+    },
+    {
+      "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_3",
+      "targets": [
+        "Add Actor World Rotation"
+      ]
+    }
+  ],
+  "disconnected": [],
+  "ticks_after": [
+    {
+      "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+      "targets": []
+    },
+    {
+      "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+      "targets": [
+        "Add Actor World Rotation"
+      ]
+    }
+  ],
+  "pass": true
+}

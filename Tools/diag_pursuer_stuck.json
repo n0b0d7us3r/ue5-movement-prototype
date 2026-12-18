@@ -1,0 +1,113 @@
+{
+  "steps": [],
+  "errors": [],
+  "graph": [
+    {
+      "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+      "class": "K2Node_Event",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_3",
+      "links": {
+        "then": [
+          "SimpleMoveToActor.execute"
+        ]
+      }
+    },
+    {
+      "title": "GetController",
+      "class": "K2Node_CallFunction",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_0",
+      "links": {
+        "ReturnValue": [
+          "SimpleMoveToActor.Controller"
+        ]
+      }
+    },
+    {
+      "title": "GetPlayerPawn",
+      "class": "K2Node_CallFunction",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_1",
+      "links": {
+        "ReturnValue": [
+          "SimpleMoveToActor.Goal"
+        ]
+      }
+    },
+    {
+      "title": "SimpleMoveToActor",
+      "class": "K2Node_CallFunction",
+      "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_2",
+      "links": {
+        "execute": [
+          "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick.then"
+        ],
+        "Controller": [
+          "GetController.ReturnValue"
+        ],
+        "Goal": [
+          "GetPlayerPawn.ReturnValue"
+        ]
+      }
+    }
+  ],
+  "cdo": {
+    "ai": "<Object '/Script/AIModule.AIController' (0x00007FF45C28F6B0) Class 'Class'>",
+    "auto_possess": "<AutoPossessAI.PLACED_IN_WORLD_OR_SPAWNED: 3>",
+    "ctrl_yaw": false,
+    "speed": 161.0,
+    "orient": true,
+    "desired_rot": false,
+    "movement_mode": "<MovementMode.MOVE_WALKING: 1>",
+    "gravity": 1.0,
+    "cap_hh": 85.0,
+    "cap_r": 35.0,
+    "anim_mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+    "anim": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "rate": 0.6324999928474426,
+    "mesh_scale": "<Struct 'Vector' (0x000002BCA69801B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "mesh_rot": "<Struct 'Rotator' (0x000002BCA6980198) {pitch: 0.000000, yaw: -90.000183, roll: 0.000000}>",
+    "root_scale": "<Struct 'Vector' (0x000002BCA68DA9B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "rvo": true,
+    "nav_agent": {
+      "r": -1.0,
+      "h": -1.0,
+      "can_walk": true
+    }
+  },
+  "level": {
+    "pursuers": [
+      {
+        "label": "BP_GiantPursuer",
+        "class": "BP_GiantPursuer_C",
+        "loc": "<Struct 'Vector' (0x000002BCA6333948) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+        "scale": "<Struct 'Vector' (0x000002BCA6333948) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+        "rot": "<Struct 'Rotator' (0x000002BCA6333948) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+        "controller": "None",
+        "actor_speed": 161.0,
+        "actor_mode": "<MovementMode.MOVE_NONE: 0>"
+      }
+    ],
+    "player_starts": [
+      "<Struct 'Vector' (0x000002BCA63129A8) {x: 255.828979, y: -2140.863746, z: 133.988486}>"
+    ],
+    "nav": [
+      {
+        "label": "RecastNavMesh0",
+        "r": 35.0,
+        "h": 144.0,
+        "loc": "<Struct 'Vector' (0x000002BCA6333948) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+      }
+    ]
+  },
+  "nav_test": {
+    "navsys": "<Object '/Game/Voyager/Demo/Levels/LevelCover.LevelCover:NavigationSystemV1_0' (0x000002BCAC7D1800) Class 'NavigationSystemV1'>",
+    "path_cost_self": "(<NavigationQueryResult.SUCCESS: 3>, 0.0)",
+    "project_pursuer": "None",
+    "path_to_ps": {
+      "valid": false,
+      "partial": false,
+      "points": "<Object '/Game/Voyager/Demo/Levels/LevelCover.LevelCover:NavigationSystemV1_0.NavigationPath_0' (0x000002BCB42053C0) Class 'NavigationPath'>"
+    }
+  },
+  "has_simple_move": true,
+  "has_add_move": false
+}

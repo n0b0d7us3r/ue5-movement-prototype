@@ -1,0 +1,163 @@
+{
+  "tries": [
+    {
+      "obj": "bp",
+      "prop": "widget_tree",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'widget_tree' for attribute 'widget_tree' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "cdo",
+      "prop": "widget_tree",
+      "ok": false,
+      "err": "WB_GameKeys_C: Failed to find property 'widget_tree' for attribute 'widget_tree' on 'WB_GameKeys_C'"
+    },
+    {
+      "obj": "bp",
+      "prop": "WidgetTree",
+      "ok": false,
+      "err": "WidgetBlueprint: Property 'WidgetTree' for attribute 'WidgetTree' on 'WidgetBlueprint' is protected and cannot be read"
+    },
+    {
+      "obj": "cdo",
+      "prop": "WidgetTree",
+      "ok": false,
+      "err": "WB_GameKeys_C: Property 'WidgetTree' for attribute 'WidgetTree' on 'WB_GameKeys_C' is protected and cannot be read"
+    },
+    {
+      "obj": "bp",
+      "prop": "widgettree",
+      "ok": false,
+      "err": "WidgetBlueprint: Property 'WidgetTree' for attribute 'widgettree' on 'WidgetBlueprint' is protected and cannot be read"
+    },
+    {
+      "obj": "cdo",
+      "prop": "widgettree",
+      "ok": false,
+      "err": "WB_GameKeys_C: Property 'WidgetTree' for attribute 'widgettree' on 'WB_GameKeys_C' is protected and cannot be read"
+    },
+    {
+      "obj": "bp",
+      "prop": "tree",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'tree' for attribute 'tree' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "cdo",
+      "prop": "tree",
+      "ok": false,
+      "err": "WB_GameKeys_C: Failed to find property 'tree' for attribute 'tree' on 'WB_GameKeys_C'"
+    },
+    {
+      "obj": "bp",
+      "prop": "RootWidget",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'RootWidget' for attribute 'RootWidget' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "cdo",
+      "prop": "RootWidget",
+      "ok": false,
+      "err": "WB_GameKeys_C: Failed to find property 'RootWidget' for attribute 'RootWidget' on 'WB_GameKeys_C'"
+    },
+    {
+      "obj": "bp",
+      "prop": "root_widget",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'root_widget' for attribute 'root_widget' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "cdo",
+      "prop": "root_widget",
+      "ok": false,
+      "err": "WB_GameKeys_C: Failed to find property 'root_widget' for attribute 'root_widget' on 'WB_GameKeys_C'"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "widget_tree",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'widget_tree' for attribute 'widget_tree' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "WidgetTree",
+      "ok": false,
+      "err": "WidgetBlueprint: Property 'WidgetTree' for attribute 'WidgetTree' on 'WidgetBlueprint' is protected and cannot be read"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "widgettree",
+      "ok": false,
+      "err": "WidgetBlueprint: Property 'WidgetTree' for attribute 'widgettree' on 'WidgetBlueprint' is protected and cannot be read"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "tree",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'tree' for attribute 'tree' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "RootWidget",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'RootWidget' for attribute 'RootWidget' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "wbp_cast",
+      "prop": "root_widget",
+      "ok": false,
+      "err": "WidgetBlueprint: Failed to find property 'root_widget' for attribute 'root_widget' on 'WidgetBlueprint'"
+    },
+    {
+      "obj": "cdo_getattr",
+      "prop": "widget_tree",
+      "ok": false,
+      "err": "'WB_GameKeys_C' object has no attribute 'widget_tree'"
+    },
+    {
+      "obj": "cdo_getattr",
+      "prop": "WidgetTree",
+      "ok": false,
+      "err": "'WB_GameKeys_C' object has no attribute 'WidgetTree'"
+    }
+  ],
+  "errors": [],
+  "bp_dir": [],
+  "cdo_dir": [
+    "set_desired_focus_widget",
+    "tool_tip_widget"
+  ],
+  "has_WidgetBlueprint": true,
+  "dir_WidgetBlueprint": [
+    "__getattribute__",
+    "__getstate__",
+    "get_blueprint_parent_class",
+    "get_blueprint_variable_category",
+    "get_blueprint_variable_read_only",
+    "get_blueprint_variable_replication",
+    "get_blueprint_variable_tooltip",
+    "get_class",
+    "get_default_object",
+    "get_editor_property",
+    "get_fname",
+    "get_full_name",
+    "get_member_variable_type",
+    "get_name",
+    "get_outer",
+    "get_outermost",
+    "get_package",
+    "get_path_name",
+    "get_skeleton_structure_signature",
+    "get_typed_outer",
+    "get_world",
+    "remove_event_dispatcher",
+    "remove_event_dispatcher_parameter"
+  ],
+  "has_WidgetBlueprintEditorUtils": false,
+  "has_UMGEditorProjectSettings": false,
+  "has_WidgetBlueprintLibrary": false,
+  "cast": "<Object '/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys.WB_GameKeys' (0x000001AEFFF12300) Class 'WidgetBlueprint'>",
+  "member_vars_short": [
+    "CoverSystem"
+  ]
+}

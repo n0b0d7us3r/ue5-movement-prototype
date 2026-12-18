@@ -1,0 +1,158 @@
+{
+  "steps": [
+    "list_events count=23"
+  ],
+  "errors": [],
+  "events": [
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517BAC0) {name: \"OnUsingBlackBoard\", description: NSLOCTEXT(\"UObjectDisplayNames\", \"AIController:OnUsingBlackBoard\", \"On Using Black Board\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517CE10) {name: \"ReceiveUnPossess\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceiveUnPossess\", \"Blueprint implementable event to react to the controller unpossessing a pawn\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517B5B0) {name: \"ReceivePossess\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceivePossess\", \"Blueprint implementable event to react to the controller possessing a pawn\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517B6A0) {name: \"ReceiveInstigatedAnyDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceiveInstigatedAnyDamage\", \"Event when this controller instigates ANY damage\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517BD60) {name: \"ReceiveTick\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveTick\", \"Event called every frame, if ticking is enabled\"), is_implemented: True}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A830) {name: \"ReceiveRadialDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveRadialDamage\", \"Event when this actor takes RADIAL damage\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5177680) {name: \"ReceivePointDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceivePointDamage\", \"Event when this actor takes POINT damage\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5174650) {name: \"ReceiveEndPlay\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveEndPlay\", \"Event to notify blueprints this actor is being deleted or removed from a level.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5177230) {name: \"ReceiveDestroyed\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveDestroyed\", \"Called when the actor has been explicitly destroyed.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA51729D0) {name: \"ReceiveBeginPlay\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveBeginPlay\", \"Event when play begins for this actor.\"), is_implemented: True}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5172730) {name: \"ReceiveAsyncPhysicsTick\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveAsyncPhysicsTick\", \"Event called every physics tick if bAsyncPhysicsTickEnabled is true\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A680) {name: \"ReceiveAnyDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveAnyDamage\", \"Event when this actor takes ANY damage\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5173840) {name: \"ReceiveActorOnReleased\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnReleased\", \"Event when this actor is under the mouse when left mouse button is released while using the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA51773E0) {name: \"ReceiveActorOnInputTouchLeave\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchLeave\", \"Event when this actor has a finger moved off of it with the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A8F0) {name: \"ReceiveActorOnInputTouchEnter\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchEnter\", \"Event when this actor has a finger moved over it with the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517BEB0) {name: \"ReceiveActorOnInputTouchEnd\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchEnd\", \"Event when this actor is under the finger when untouched when click events are enabled.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5177200) {name: \"ReceiveActorOnInputTouchBegin\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchBegin\", \"Event when this actor is touched when click events are enabled.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A920) {name: \"ReceiveActorOnClicked\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnClicked\", \"Event when this actor is clicked by the mouse when using the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA51738A0) {name: \"ReceiveActorEndCursorOver\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorEndCursorOver\", \"Event when this actor has the mouse moved off of it with the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517BDF0) {name: \"ReceiveActorBeginCursorOver\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorBeginCursorOver\", \"Event when this actor has the mouse moved over it with the clickable interface.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A470) {name: \"K2_OnReset\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnReset\", \"Event called when this Actor is reset to its initial state - used when restarting level without reloading.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA517BB80) {name: \"K2_OnEndViewTarget\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnEndViewTarget\", \"Event called when this Actor is no longer the view target for the given PlayerController.\"), is_implemented: False}>",
+    "<Struct 'BlueprintFunctionInfo' (0x000002EBA5172160) {name: \"K2_OnBecomeViewTarget\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnBecomeViewTarget\", \"Event called when this Actor becomes the view target for the given PlayerController.\"), is_implemented: False}>"
+  ],
+  "pins": {},
+  "create_entry_point_doc": "X.create_entry_point(graph, identity, location) -> EdGraphNode\r\nCreates the entry point that Identity names, such as \"entry self.ReceiveBeginPlay\", \"entry Custom|Fire\" or \"entry Key|Ctrl+F5\". The\nleading \"entry \" is optional, so GetNodeReference(Node) round-trips. A key event spells its modifiers before the key, in the order\nCtrl, Alt, Shift, Cmd.\nAn inherited or interface function becomes an event node, which needs an event graph, or an override function graph, whichever the\nengine requires. The result is the event node or the new graph's function entry node. An override graph ignores Graph and Location;\nany graph of the Blueprint will do.\nIt never creates a new function: use AddFunctionGraph for that. An entry point the Blueprint already implements is an error, except\nfor a disabled placeholder event, which is replaced. Returns null when the identity names no entry point.\r\n\r\nArgs:\r\n    graph (EdGraph): \r\n    identity (str): \r\n    location (Vector2D): \r\n\r\nReturns:\r\n    EdGraphNode:",
+  "add_event_override_doc": "X.add_event_override(blueprint, event_name, position) -> K2Node_Event\r\nCreates an event-override node in the Blueprint's event graph for an inherited\nevent-shape function.\n\nIf an event node for this function already exists on the Blueprint it is returned\nunchanged. Fails (returns nullptr) when the function is not an event-shape\noverridable on this Blueprint, when no event graph exists, or when the Blueprint\nis invalid.\r\n\r\nArgs:\r\n    blueprint (Blueprint): The blueprint to add the event override to\r\n    event_name (Name): Name of an inherited overridable event-shape function.\r\n    position (IntPoint): Position for the new node in the event graph.\r\n\r\nReturns:\r\n    K2Node_Event: The event-override node, or nullptr if it could not be created.",
+  "list_events_doc": "X.list_events(blueprint) -> Array[BlueprintFunctionInfo]\r\nLists all events visible on this Blueprint: locally defined custom events, overridable\nparent-class events, and event-shape interface members. Each entry carries an\nis_implemented flag indicating whether the event node has been placed on the Blueprint.\r\n\r\nArgs:\r\n    blueprint (Blueprint): \r\n\r\nReturns:\r\n    Array[BlueprintFunctionInfo]:",
+  "create_node_doc": "X.create_node_from_reference(graph, reference, location) -> EdGraphNode\r\nCreates the node that Reference names, such as \"KismetSystemLibrary.PrintString\", \"set self.Health\" or \"cast Pawn\", at Location.\nDeclarations are not created here: \"|Timeline\" and \"|AddComponent\" take AddTimeline and AddComponentNode, and every reference\nGetNodeReference spells with \"entry\" (events, input events, function entry nodes) takes CreateEntryPoint.\nReturns null for a malformed, unresolved or declaration reference.\r\n\r\nArgs:\r\n    graph (EdGraph): \r\n    reference (str): \r\n    location (Vector2D): \r\n\r\nReturns:\r\n    EdGraphNode:",
+  "event_samples": [
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA51744A0) {name: \"OnUsingBlackBoard\", description: NSLOCTEXT(\"UObjectDisplayNames\", \"AIController:OnUsingBlackBoard\", \"On Using Black Board\"), is_implemented",
+      "name": "OnUsingBlackBoard"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5170900) {name: \"ReceiveUnPossess\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceiveUnPossess\", \"Blueprint implementable event to react to the ",
+      "name": "ReceiveUnPossess"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5175DF0) {name: \"ReceivePossess\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceivePossess\", \"Blueprint implementable event to react to the cont",
+      "name": "ReceivePossess"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517EDF0) {name: \"ReceiveInstigatedAnyDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Controller:ReceiveInstigatedAnyDamage\", \"Event when this controller",
+      "name": "ReceiveInstigatedAnyDamage"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517D710) {name: \"ReceiveTick\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveTick\", \"Event called every frame, if ticking is enabled\"), is_impleme",
+      "name": "ReceiveTick"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA51745F0) {name: \"ReceiveRadialDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveRadialDamage\", \"Event when this actor takes RADIAL damage\"), ",
+      "name": "ReceiveRadialDamage"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5171500) {name: \"ReceivePointDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceivePointDamage\", \"Event when this actor takes POINT damage\"), is_",
+      "name": "ReceivePointDamage"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517E2E0) {name: \"ReceiveEndPlay\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveEndPlay\", \"Event to notify blueprints this actor is being deleted ",
+      "name": "ReceiveEndPlay"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517D500) {name: \"ReceiveDestroyed\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveDestroyed\", \"Called when the actor has been explicitly destroyed",
+      "name": "ReceiveDestroyed"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A0E0) {name: \"ReceiveBeginPlay\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveBeginPlay\", \"Event when play begins for this actor.\"), is_implem",
+      "name": "ReceiveBeginPlay"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5176F90) {name: \"ReceiveAsyncPhysicsTick\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveAsyncPhysicsTick\", \"Event called every physics tick if bA",
+      "name": "ReceiveAsyncPhysicsTick"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA51768D0) {name: \"ReceiveAnyDamage\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveAnyDamage\", \"Event when this actor takes ANY damage\"), is_implem",
+      "name": "ReceiveAnyDamage"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5174BF0) {name: \"ReceiveActorOnReleased\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnReleased\", \"Event when this actor is under the mous",
+      "name": "ReceiveActorOnReleased"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517D5C0) {name: \"ReceiveActorOnInputTouchLeave\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchLeave\", \"Event when this actor has",
+      "name": "ReceiveActorOnInputTouchLeave"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517FA80) {name: \"ReceiveActorOnInputTouchEnter\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchEnter\", \"Event when this actor has",
+      "name": "ReceiveActorOnInputTouchEnter"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517E100) {name: \"ReceiveActorOnInputTouchEnd\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchEnd\", \"Event when this actor is unde",
+      "name": "ReceiveActorOnInputTouchEnd"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517A200) {name: \"ReceiveActorOnInputTouchBegin\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnInputTouchBegin\", \"Event when this actor is ",
+      "name": "ReceiveActorOnInputTouchBegin"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517F900) {name: \"ReceiveActorOnClicked\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorOnClicked\", \"Event when this actor is clicked by the m",
+      "name": "ReceiveActorOnClicked"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517EFA0) {name: \"ReceiveActorEndCursorOver\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorEndCursorOver\", \"Event when this actor has the mou",
+      "name": "ReceiveActorEndCursorOver"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5176480) {name: \"ReceiveActorBeginCursorOver\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:ReceiveActorBeginCursorOver\", \"Event when this actor has the",
+      "name": "ReceiveActorBeginCursorOver"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA5170F90) {name: \"K2_OnReset\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnReset\", \"Event called when this Actor is reset to its initial state - us",
+      "name": "K2_OnReset"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517F600) {name: \"K2_OnEndViewTarget\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnEndViewTarget\", \"Event called when this Actor is no longer the v",
+      "name": "K2_OnEndViewTarget"
+    },
+    {
+      "str": "<Struct 'BlueprintFunctionInfo' (0x000002EBA517EEE0) {name: \"K2_OnBecomeViewTarget\", description: NSLOCTEXT(\"UObjectToolTips\", \"Actor:K2_OnBecomeViewTarget\", \"Event called when this Actor becomes the ",
+      "name": "K2_OnBecomeViewTarget"
+    }
+  ],
+  "q": {
+    "ReceiveTick": 1,
+    "Receive Begin Play": 1,
+    "ReceiveBeginPlay": 1,
+    "Event Receive Tick": 0,
+    "Tick(float": 0,
+    "K2Node_Event": 0
+  },
+  "q_samples": {
+    "ReceiveTick": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x000002EBBF842680) {reference: \"entry self.ReceiveTick\", palette_name: LOCGEN_FORMAT_ORDERED(NSLOCTEXT(\"BlueprintEventNodeSpawner\", \"EventWi"
+    ],
+    "Receive Begin Play": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x000002EBBF8424C0) {reference: \"entry self.ReceiveBeginPlay\", palette_name: LOCGEN_FORMAT_ORDERED(NSLOCTEXT(\"BlueprintEventNodeSpawner\", \"Ev"
+    ],
+    "ReceiveBeginPlay": [
+      "<Struct 'BlueprintNodeReferenceMatch' (0x000002EBBF842F80) {reference: \"entry self.ReceiveBeginPlay\", palette_name: LOCGEN_FORMAT_ORDERED(NSLOCTEXT(\"BlueprintEventNodeSpawner\", \"Ev"
+    ]
+  },
+  "entry_tries": [
+    "(<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph' (0x000002EB94E103C0) Class 'EdGraph'>, 'ReceiveTick') -> create_entry_point() required argument 'location' (pos 3) not found",
+    "(<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI' (0x000002EB92EA6600) Class 'Blueprint'>, 'ReceiveTick') -> create_entry_point() required argument 'location' (pos 3) not found",
+    "(<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph' (0x000002EB94E103C0) Class 'EdGraph'>, 'Tick') -> create_entry_point() required argument 'location' (pos 3) not found"
+  ],
+  "override_tries": [
+    "(<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI' (0x000002EB92EA6600) Class 'Blueprint'>, 'ReceiveTick') -> add_event_override() required argument 'position' (pos 3) not found",
+    "(<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI' (0x000002EB92EA6600) Class 'Blueprint'>, Name(\"ReceiveTick\")) -> add_event_override() required argument 'position' (pos 3) not found"
+  ]
+}

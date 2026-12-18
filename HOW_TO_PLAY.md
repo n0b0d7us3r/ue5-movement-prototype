@@ -1,0 +1,43 @@
+# VoyagerCoverWork — рабочая копия
+
+Базис: копия `VoyagerCoverTest` (Voyager Cover System).  
+CoverPursuit и эталон `VoyagerCoverTest` **не** меняются.
+
+## Открыть
+
+`D:\PROJECT\VoyagerCoverWork\VoyagerCoverWork.uproject` → UE 5.9  
+Карта: `/Game/Voyager/Demo/Levels/LevelCover` → Play
+
+## Персонаж по умолчанию
+
+**Белый классический UE4 mannequin:**
+- Pawn: `BP_MainCharCover_UE4M`
+- Mesh: `SK_MannequinCover`
+
+## Крупный враг-преследователь
+
+На `LevelCover` стоит **`BP_GiantPursuer`**:
+- тот же манекен (`SK_MannequinCover`)
+- анимация: **`Anim_ThirdPersonWalk`** (руки вниз), play rate **~0.63**
+- скорость **161**
+- преследует игрока: `AddActorWorldOffset` (sweep) + поворот к цели + `SimpleMoveToActor` по навмешу
+- визуальный масштаб mesh **×1.5**
+- не атакует
+
+Ассет: `/Game/Voyager/Blueprints/Characters/BP_GiantPursuer`
+
+Звук укрытия отключён (`PlaySound2D` в `BP_ActionCover` / `BP_MainCharCoverParent`).
+
+## Смена скинов
+
+Отключена (IMC + UI без Change Mesh).
+
+## Укрытие
+
+| Действие | Клавиша |
+|---|---|
+| Войти / выйти из укрытия | **Space** |
+| Прицел | RMB |
+| Огонь | LMB |
+
+Прыжок: **Left Ctrl** (не Space).

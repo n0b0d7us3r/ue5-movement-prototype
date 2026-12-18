@@ -1,0 +1,45 @@
+{
+  "steps": [
+    "Broke all pins: GetController",
+    "Broke all pins: GetPlayerPawn",
+    "Broke all pins: SimpleMoveToActor",
+    "Broke all pins: PlayAnimation",
+    "Broke all pins: SetPlayRate",
+    "BeginPlay targets=[]",
+    "BeginPlay targets=[]",
+    "BeginPlay targets=[]",
+    "remove_unused_nodes -> None",
+    "compile=True",
+    "saved=True",
+    "remaining=['\u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay', '\u0421\u043e\u0431\u044b\u0442\u0438\u0435 ActorBeginOverlap', '\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick', 'float * float', 'MakeRotator', 'Add Actor World Rotation', 'GetActorForwardVector', 'AddMovementInput', '\u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay', 'SetPlayRate']",
+    "PASS=True"
+  ],
+  "errors": [],
+  "removed_titles": [
+    "GetController",
+    "GetPlayerPawn",
+    "SimpleMoveToActor",
+    "PlayAnimation",
+    "SetPlayRate"
+  ],
+  "verify": {
+    "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+    "anim_class": "None",
+    "anim": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "rate": 0.550000011920929,
+    "speed": 140.0
+  },
+  "remaining": [
+    "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay",
+    "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 ActorBeginOverlap",
+    "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+    "float * float",
+    "MakeRotator",
+    "Add Actor World Rotation",
+    "GetActorForwardVector",
+    "AddMovementInput",
+    "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay",
+    "SetPlayRate"
+  ],
+  "pass": true
+}

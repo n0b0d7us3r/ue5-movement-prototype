@@ -1,0 +1,66 @@
+{
+  "steps": [
+    "subsystem=<Object '/Engine/Transient.EditorEngine_0:WidgetBlueprintEditorSubsystem_0' (0x000001F429F3A4C0) Class 'WidgetBlueprintEditorSubsystem'>",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys GetWidgets count=20",
+    "RemoveWidget WB_EnhancedInputIndicator_C_0 -> True",
+    "Saved /Game/Voyager/Blueprints/WidgetBP/WB_GameKeys=True",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant GetWidgets count=15",
+    "RemoveWidget WB_EnhancedInputIndicator_C_16 -> True",
+    "Saved /Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant=True"
+  ],
+  "errors": [],
+  "widgets": {
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys": {
+      "removed": [
+        {
+          "name": "WB_EnhancedInputIndicator_C_0",
+          "ok": true,
+          "class": "WB_EnhancedInputIndicator_C"
+        }
+      ],
+      "matched": [
+        {
+          "name": "WB_EnhancedInputIndicator_14",
+          "reason": "bound:<Object '/Game/Voyager/Inputs/DigitalBoolInputActions/IA_ChangeMesh.IA_ChangeMesh' (0x000001F478EF5880) Class 'InputAction'>",
+          "txt": ""
+        }
+      ],
+      "rows": [],
+      "count": 20,
+      "saved": true,
+      "leftover": []
+    },
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant": {
+      "removed": [
+        {
+          "name": "WB_EnhancedInputIndicator_C_16",
+          "ok": true,
+          "class": "WB_EnhancedInputIndicator_C"
+        }
+      ],
+      "matched": [
+        {
+          "name": "WB_EnhancedInputIndicator_10",
+          "reason": "bound:<Object '/Game/Voyager/Inputs/DigitalBoolInputActions/IA_ChangeMesh.IA_ChangeMesh' (0x000001F478EF5880) Class 'InputAction'>",
+          "txt": ""
+        }
+      ],
+      "rows": [],
+      "count": 15,
+      "saved": true,
+      "leftover": []
+    }
+  },
+  "verify": {
+    "default_pawn": "BP_MainCharCover_UE4M_C",
+    "default_mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "Content\\Voyager\\Blueprints\\WidgetBP\\WB_GameKeys.uasset": {
+      "has_Change_Mesh_str": false,
+      "has_IA_ChangeMesh": false
+    },
+    "Content\\Voyager\\Blueprints\\WidgetBP\\WB_GameKeysImportant.uasset": {
+      "has_Change_Mesh_str": false,
+      "has_IA_ChangeMesh": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Unreal Engine generated
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.opendb
+*.pdb
+*.sln
+*.suo
+.vs/
+
+# Keep Content assets tracked
+!Content/**/*.uasset
+!Content/**/*.umap

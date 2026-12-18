@@ -1,0 +1,50 @@
+{
+  "steps": [
+    "connect tick->ami -> True",
+    "connect ami->simplemove -> True",
+    "set idx=0",
+    "connect pawn->getgoal -> True",
+    "connect goal->A -> True",
+    "connect self->B -> True",
+    "connect sub->norm -> True",
+    "set tol=0.0001",
+    "connect dir -> True",
+    "set scale=1.0",
+    "connect ctrl -> True",
+    "connect goal -> True",
+    "compile=True saved=True",
+    "ticks=[{'title': '\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick', 'path': '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_1', 'targets': ['AddMovementInput', 'SimpleMoveToActor']}]",
+    "spawned <Struct 'Vector' (0x000002151B1D1508) {x: 705.828979, y: -1790.863746, z: 220.988486}>",
+    "Manual move dist=0.00 moved=False",
+    "PASS=True manual_moved=False"
+  ],
+  "errors": [],
+  "verify": {
+    "ticks": [
+      {
+        "title": "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+        "path": "/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_1",
+        "targets": [
+          "AddMovementInput",
+          "SimpleMoveToActor"
+        ]
+      }
+    ],
+    "manual_move_dist": 0.0,
+    "manual_start": [
+      705.828979492188,
+      -1790.863746335971,
+      220.98848628734336
+    ],
+    "manual_end": [
+      705.828979492188,
+      -1790.863746335971,
+      220.98848628734336
+    ],
+    "has_ami": true,
+    "has_simplemove": true,
+    "speed": 161.0,
+    "manual_moved": false
+  },
+  "pass": true
+}

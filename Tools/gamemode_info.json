@@ -1,0 +1,5 @@
+{
+  "gm": "<Object '/Game/Voyager/Blueprints/GameModes/BP_TestGameMode.BP_TestGameMode' (0x0000019959D00C00) Class 'Blueprint'>",
+  "generated": "<built-in method generated_class of Blueprint object at 0x000001991016B270>",
+  "err": "NativizeClass: Cannot nativize 'builtin_function_or_method_with_closure' as 'Class' (allowed Class type: '<any>')\n  TypeError: NativizeObject: Cannot nativize 'builtin_function_or_method_with_closure' as 'Object' (allowed Class type: 'Class')"
+}

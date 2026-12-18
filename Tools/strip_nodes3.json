@@ -1,0 +1,22 @@
+{
+  "found": [],
+  "removed": [],
+  "errors": [
+    "GameInputs ChangeMesh: 'BlueprintNodeReferenceMatch' object has no attribute 'get_class'",
+    "GameInputs Change Mesh: 'BlueprintNodeReferenceMatch' object has no attribute 'get_class'",
+    "EventGraph ChangeMesh: 'BlueprintNodeReferenceMatch' object has no attribute 'get_class'",
+    "EventGraph Change Mesh: 'BlueprintNodeReferenceMatch' object has no attribute 'get_class'"
+  ],
+  "actions": [
+    "GameInputs query=ChangeMesh count=161",
+    "GameInputs query=IA_ChangeMesh count=0",
+    "GameInputs query=Change Mesh count=161",
+    "GameInputs query=InpActEvt_IA_ChangeMesh count=0",
+    "EventGraph query=ChangeMesh count=161",
+    "EventGraph query=IA_ChangeMesh count=0",
+    "EventGraph query=Change Mesh count=161",
+    "EventGraph query=InpActEvt_IA_ChangeMesh count=0",
+    "Compiled+saved BP_TestGameMode"
+  ],
+  "find_doc": "X.find_node_references(graph, query) -> Array[BlueprintNodeReferenceMatch]\r\nPalette text or a reference, matched without regard to case or spaces against the displayed menu names,\ncategory paths and keywords. Every match is returned, with its text as the editor displays it: those whose menu name or\nreference is the query come first, then those whose menu name starts with it.\r\n\r\nArgs:\r\n    graph (EdGraph): \r\n    query (str): \r\n\r\nReturns:\r\n    Array[BlueprintNodeReferenceMatch]:"
+}

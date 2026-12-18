@@ -1,0 +1,111 @@
+{
+  "steps": [
+    "graph=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph' (0x0000025713F7C0C0) Class 'EdGraph'> names=[Name(\"UserConstructionScript\"), Name(\"EventGraph\")]",
+    "Movement fixed: orient_to_movement=True, yaw_from_controller=False, speed=420",
+    "AnimBP_Soldier confirmed",
+    "existing vars=['/Script/Engine.Character.Mesh', '/Script/Engine.Character.CharacterMovement', '/Script/Engine.Character.CapsuleComponent', '/Script/Engine.Character.ArrowComponent', '/Script/Engine.Character.BasedMovement', '/Script/Engine.Character.ReplicatedBasedMovement', '/Script/Engine.Character.ReplicatedServerLastTransformUpdateTimeStamp', '/Script/Engine.Character.ReplayLastTransformUpdateTimeStamp', '/Script/Engine.Character.BaseRotationOffset', '/Script/Engine.Character.BaseTranslationOffset', '/Script/Engine.Character.ReplicatedGravityDirection', '/Script/Engine.Character.AnimRootMotionTranslationScale', '/Script/Engine.Character.CrouchedEyeHeight', '/Script/Engine.Character.bInBaseReplication', '/Script/Engine.Character.bIsCrouched', '/Script/Engine.Character.bProxyIsJumpForceApplied', '/Script/Engine.Character.bPressedJump', '/Script/Engine.Character.bClientUpdating', '/Script/Engine.Character.bClientWasFalling', '/Script/Engine.Character.bClientResimulateRootMotion', '/Script/Engine.Character.bClientResimulateRootMotionSources', '/Script/Engine.Character.bSimGravityDisabled', '/Script/Engine.Character.bClientCheckEncroachmentOnNetUpdate', '/Script/Engine.Character.bServerMoveIgnoreRootMotion', '/Script/Engine.Character.bWasJumping', '/Script/Engine.Character.bProxyIsCharacterMovementActive', '/Script/Engine.Character.ReplicatedMovementMode', '/Script/Engine.Character.JumpKeyHoldTime', '/Script/Engine.Character.JumpForceTimeRemaining', '/Script/Engine.Character.ProxyJumpForceStartedTime', '/Script/Engine.Character.JumpMaxHoldTime', '/Script/Engine.Character.JumpMaxCount', '/Script/Engine.Character.JumpCurrentCount', '/Script/Engine.Character.JumpCurrentCountPreJump', '/Script/Engine.Character.OnReachedJumpApex', '/Script/Engine.Character.LandedDelegate', '/Script/Engine.Character.MovementModeChangedDelegate', '/Script/Engine.Character.OnCharacterMovementUpdated', '/Script/Engine.Character.SavedRootMotion', '/Script/Engine.Character.ClientRootMotionParams', '/Script/Engine.Character.RootMotionRepMoves', '/Script/Engine.Character.RepRootMotion', '/Script/Engine.Pawn.bUseControllerRotationPitch', '/Script/Engine.Pawn.bUseControllerRotationYaw', '/Script/Engine.Pawn.bUseControllerRotationRoll', '/Script/Engine.Pawn.bCanAffectNavigationGeneration', '/Script/Engine.Pawn.bIsLocalViewTarget', '/Script/Engine.Pawn.BaseEyeHeight', '/Script/Engine.Pawn.AutoPossessPlayer', '/Script/Engine.Pawn.AutoPossessAI', '/Script/Engine.Pawn.RemoteViewPitch16', '/Script/Engine.Pawn.RemoteViewPitch', '/Script/Engine.Pawn.AIControllerClass', '/Script/Engine.Pawn.PlayerState', '/Script/Engine.Pawn.LastHitBy', '/Script/Engine.Pawn.Controller', '/Script/Engine.Pawn.PreviousController', '/Script/Engine.Pawn.ReceiveControllerChangedDelegate', '/Script/Engine.Pawn.ReceiveRestartedDelegate', '/Script/Engine.Pawn.ControlInputVector', '/Script/Engine.Pawn.LastControlInputVector', '/Script/Engine.Pawn.OverrideInputComponentClass', '/Script/Engine.Actor.PrimaryActorTick', '/Script/Engine.Actor.bNetTemporary', '/Script/Engine.Actor.bOnlyRelevantToOwner', '/Script/Engine.Actor.bAlwaysRelevant', '/Script/Engine.Actor.bReplicateMovement', '/Script/Engine.Actor.bCallPreReplication', '/Script/Engine.Actor.bCallPreReplicationForReplay', '/Script/Engine.Actor.bHidden', '/Script/Engine.Actor.bTearOff', '/Script/Engine.Actor.bForceNetAddressable', '/Script/Engine.Actor.LevelInstanceType', '/Script/Engine.Actor.LevelInstanceFlags', '/Script/Engine.Actor.bIsMainWorldOnly', '/Script/Engine.Actor.bIgnoreInPIE', '/Script/Engine.Actor.bForceDuplicateInPIE', '/Script/Engine.Actor.bExchangedRoles', '/Script/Engine.Actor.bNetLoadOnClient', '/Script/Engine.Actor.bNetUseOwnerRelevancy', '/Script/Engine.Actor.bRelevantForNetworkReplays', '/Script/Engine.Actor.bRelevantForLevelBounds', '/Script/Engine.Actor.bReplayRewindable', '/Script/Engine.Actor.bAllowTickBeforeBeginPlay', '/Script/Engine.Actor.bAutoDestroyWhenFinished', '/Script/Engine.Actor.bCanBeDamaged', '/Script/Engine.Actor.bBlockInput', '/Script/Engine.Actor.bCollideWhenPlacing', '/Script/Engine.Actor.bFindCameraComponentWhenViewTarget', '/Script/Engine.Actor.bGenerateOverlapEventsDuringLevelStreaming', '/Script/Engine.Actor.bIgnoresOriginShifting', '/Script/Engine.Actor.bEnableAutoLODGeneration', '/Script/Engine.Actor.bIsEditorOnlyActor', '/Script/Engine.Actor.bReplicates', '/Script/Engine.Actor.bCanBeInCluster', '/Script/Engine.Actor.bMigratingAsset', '/Script/Engine.Actor.bAllowReceiveTickEventOnDedicatedServer', '/Script/Engine.Actor.bReplicateUsingRegisteredSubObjectList', '/Script/Engine.Actor.bActorEnableCollision', '/Script/Engine.Actor.bActorIsBeingDestroyed', '/Script/Engine.Actor.bAsyncPhysicsTickEnabled', '/Script/Engine.Actor.UpdateOverlapsMethodDuringLevelStreaming', '/Script/Engine.Actor.DefaultUpdateOverlapsMethodDuringLevelStreaming', '/Script/Engine.Actor.RemoteRole', '/Script/Engine.Actor.InitialLifeSpan', '/Script/Engine.Actor.CustomTimeDilation', '/Script/Engine.Actor.RayTracingGroupId', '/Script/Engine.Actor.GridPlacement', '/Script/Engine.Actor.RuntimeGrid', '/Script/Engine.Actor.AttachmentReplication', '/Script/Engine.Actor.ReplicatedMovement', '/Script/Engine.Actor.Owner', '/Script/Engine.Actor.NetDriverName', '/Script/Engine.Actor.Role', '/Script/Engine.Actor.NetDormancy', '/Script/Engine.Actor.SpawnCollisionHandlingMethod', '/Script/Engine.Actor.AutoReceiveInput', '/Script/Engine.Actor.InputPriority', '/Script/Engine.Actor.InputComponent', '/Script/Engine.Actor.NetTag', '/Script/Engine.Actor.NetCullDistanceSquared', '/Script/Engine.Actor.NetUpdateFrequency', '/Script/Engine.Actor.MinNetUpdateFrequency', '/Script/Engine.Actor.NetPriority', '/Script/Engine.Actor.PhysicsReplicationMode', '/Script/Engine.Actor.Instigator', '/Script/Engine.Actor.Children', '/Script/Engine.Actor.RootComponent', '/Script/Engine.Actor.PivotOffset', '/Script/Engine.Actor.HLODLayer', '/Script/Engine.Actor.ObjectsDetachedFromExternalPackage', '/Script/Engine.Actor.Layers', '/Script/Engine.Actor.ParentComponentActor', '/Script/Engine.Actor.ParentComponent', '/Script/Engine.Actor.ActorGuid', '/Script/Engine.Actor.ActorInstanceGuid', '/Script/Engine.Actor.ContentBundleGuid', '/Script/Engine.Actor.DataLayers', '/Script/Engine.Actor.DataLayerAssets', '/Script/Engine.Actor.ExternalDataLayerAsset', '/Script/Engine.Actor.GroupActor', '/Script/Engine.Actor.SpriteScale', '/Script/Engine.Actor.HiddenEditorViews', '/Script/Engine.Actor.ActorLabel', '/Script/Engine.Actor.FolderPath', '/Script/Engine.Actor.FolderGuid', '/Script/Engine.Actor.bHiddenEd', '/Script/Engine.Actor.bIsEditorPreviewActor', '/Script/Engine.Actor.bHiddenEdLayer', '/Script/Engine.Actor.bHiddenEdLevel', '/Script/Engine.Actor.bLockLocation', '/Script/Engine.Actor.bActorLabelEditable', '/Script/Engine.Actor.bEditable', '/Script/Engine.Actor.bListedInSceneOutliner', '/Script/Engine.Actor.bOptimizeBPComponentData', '/Script/Engine.Actor.bCanPlayFromHere', '/Script/Engine.Actor.bIsSpatiallyLoaded', '/Script/Engine.Actor.bHiddenEdTemporary', '/Script/Engine.Actor.bForceExternalActorLevelReferenceForPIE', '/Script/Engine.Actor.Tags', '/Script/Engine.Actor.OnTakeAnyDamage', '/Script/Engine.Actor.OnTakePointDamage', '/Script/Engine.Actor.OnTakeRadialDamage', '/Script/Engine.Actor.OnActorBeginOverlap', '/Script/Engine.Actor.OnActorEndOverlap', '/Script/Engine.Actor.OnBeginCursorOver', '/Script/Engine.Actor.OnEndCursorOver', '/Script/Engine.Actor.OnClicked', '/Script/Engine.Actor.OnReleased', '/Script/Engine.Actor.OnInputTouchBegin', '/Script/Engine.Actor.OnInputTouchEnd', '/Script/Engine.Actor.OnInputTouchEnter', '/Script/Engine.Actor.OnInputTouchLeave', '/Script/Engine.Actor.OnActorHit', '/Script/Engine.Actor.OnDestroyed', '/Script/Engine.Actor.OnEndPlay', '/Script/Engine.Actor.InstanceComponents', '/Script/Engine.Actor.BlueprintCreatedComponents']",
+    "remove_unused_nodes -> None",
+    "tick=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_3' (0x0000025713F23900) Class 'K2Node_Event'>",
+    "tick [K2Node_Event]: [('OutputDelegate', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('DeltaSeconds', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "get_loc [K2Node_CallFunction]: [('self', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "get_home [None]: []",
+    "set_home [None]: []",
+    "get_bhome [None]: []",
+    "set_bhome [None]: []",
+    "get_idx [None]: []",
+    "set_idx [None]: []",
+    "get_rad [None]: []",
+    "set_rad [None]: []",
+    "branch [None]: []",
+    "ami [K2Node_CallFunction]: [('execute', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('self', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('WorldDirection', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ScaleValue', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('bForce', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "sub [None]: []",
+    "norm [K2Node_CallFunction]: [('A', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('Tolerance', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "vlen [None]: []",
+    "flt_lt [None]: []",
+    "branch2 [None]: []",
+    "get_time [K2Node_CallFunction]: [('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "mul [None]: []",
+    "cos [None]: []",
+    "sin [None]: []",
+    "mul_x [None]: []",
+    "mul_y [None]: []",
+    "make_off [None]: []",
+    "add_v [None]: []",
+    "fwd [K2Node_CallFunction]: [('self', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "add_yaw [K2Node_CallFunction]: [('execute', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('self', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('DeltaRotation', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('bSweep', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('bTeleport', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('SweepHitResult', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "make_rot [None]: []",
+    "mul_dt [None]: []",
+    "connect tick->add_yaw -> True",
+    "connect yaw->ami -> True",
+    "connect fwd->ami -> True",
+    "orient_rotation_to_movement=False (manual circle yaw)",
+    "Compiled BP",
+    "Removed BP_GiantPursuer",
+    "TargetPoint 0 at <Struct 'Vector' (0x00000256B1284608) {x: 1405.828979, y: -1740.863746, z: 220.988486}>",
+    "TargetPoint 1 at <Struct 'Vector' (0x00000256B1285AA8) {x: 755.828979, y: -1090.863746, z: 220.988486}>",
+    "TargetPoint 2 at <Struct 'Vector' (0x00000256B1284608) {x: 105.828979, y: -1740.863746, z: 220.988486}>",
+    "TargetPoint 3 at <Struct 'Vector' (0x00000256B1285AA8) {x: 755.828979, y: -2390.863746, z: 220.988486}>",
+    "Spawned pursuer at center <Struct 'Vector' (0x00000256B1285A08) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "PASS=True"
+  ],
+  "errors": [
+    "no type for HomeLocation",
+    "no type for PatrolIndex",
+    "no type for PatrolRadius",
+    "no type for bHomeSet",
+    "BEL default ami.scale: type object 'BlueprintEditorLibrary' has no attribute 'set_pin_default_value'"
+  ],
+  "verify": {
+    "pin_types": {
+      "vec": "None",
+      "int": "None",
+      "float": "None",
+      "bool": "None"
+    },
+    "patrol_center": {
+      "x": 755.828979492188,
+      "y": -1740.863746335971,
+      "z": 220.98848628734336
+    },
+    "patrol_radius": 650.0,
+    "waypoints": [
+      {
+        "i": 0,
+        "x": 1405.828979492188,
+        "y": -1740.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 1,
+        "x": 755.828979492188,
+        "y": -1090.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 2,
+        "x": 105.82897949218795,
+        "y": -1740.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 3,
+        "x": 755.8289794921878,
+        "y": -2390.863746335971,
+        "z": 220.98848628734336
+      }
+    ],
+    "spawn": "<Struct 'Vector' (0x00000256B1285AF8) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "use_controller_yaw": false,
+    "orient_to_movement": false,
+    "max_walk_speed": 420.0,
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x00000256FBC7A800) Class 'AnimBlueprintGeneratedClass'>",
+    "mesh_rot": {
+      "pitch": 0.0,
+      "yaw": -90.00018310546875
+    }
+  },
+  "dump": [
+    "list_graphs=[\"/Script/Engine.EdGraph'/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:UserConstructionScript'\", \"/Script/Engine.EdGraph'/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph'\"]"
+  ],
+  "pass": true
+}

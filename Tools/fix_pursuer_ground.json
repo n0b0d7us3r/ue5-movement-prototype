@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "class": "BP_MainCharCover_UE4M_C",
+    "actor_scale": "<Struct 'Vector' (0x00000188DAA9D9B8) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "mesh_loc": "<Struct 'Vector' (0x000001892AB37980) {x: 0.000084, y: -0.000158, z: -84.187027}>",
+    "mesh_rot": "<Struct 'Rotator' (0x000001892AB37998) {pitch: 0.000000, yaw: -90.000183, roll: 0.000000}>",
+    "mesh_scale": "<Struct 'Vector' (0x000001892AB379B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>",
+    "cap_hh": 85.0,
+    "cap_r": 35.0
+  },
+  "pursuer": {
+    "class": "BP_GiantPursuer_C",
+    "actor_scale": "<Struct 'Vector' (0x00000188DAA9E868) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "mesh_loc": "<Struct 'Vector' (0x00000189276FA180) {x: 0.000000, y: 0.000000, z: -135.000000}>",
+    "mesh_rot": "<Struct 'Rotator' (0x00000189276FA198) {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+    "mesh_scale": "<Struct 'Vector' (0x00000189276FA1B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>",
+    "cap_hh": 132.0,
+    "cap_r": 51.0
+  },
+  "nav": [
+    {
+      "label": "NavMesh",
+      "class": "NavMeshBoundsVolume",
+      "loc": "<Struct 'Vector' (0x00000188DAA9E908) {x: 0.000000, y: 0.000000, z: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x00000188DAA9E908) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "label": "RecastNavMesh0",
+      "class": "RecastNavMesh",
+      "loc": "<Struct 'Vector' (0x00000188DAA9FD08) {x: 0.000000, y: 0.000000, z: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x00000188DAA9FD08) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+      "agent_radius": 35.0,
+      "agent_height": 144.0,
+      "agent_max_slope": 44.0,
+      "AgentRadius": 35.0,
+      "AgentHeight": 144.0
+    }
+  ],
+  "steps": [
+    "hero {'class': 'BP_MainCharCover_UE4M_C', 'actor_scale': \"<Struct 'Vector' (0x00000188DAA9D9B8) {x: 1.000000, y: 1.000000, z: 1.000000}>\", 'mesh': '/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover', 'mesh_loc': \"<Struct 'Vector' (0x000001892AB37980) {x: 0.000084, y: -0.000158, z: -84.187027}>\", 'mesh_rot': \"<Struct 'Rotator' (0x000001892AB37998) {pitch: 0.000000, yaw: -90.000183, roll: 0.000000}>\", 'mesh_scale': \"<Struct 'Vector' (0x000001892AB379B0) {x: 1.000000, y: 1.000000, z: 1.000000}>\", 'anim': \"<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>\", 'cap_hh': 85.0, 'cap_r': 35.0}",
+    "pursuer {'class': 'BP_GiantPursuer_C', 'actor_scale': \"<Struct 'Vector' (0x00000188DAA9E868) {x: 1.000000, y: 1.000000, z: 1.000000}>\", 'mesh': '/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover', 'mesh_loc': \"<Struct 'Vector' (0x00000189276FA180) {x: 0.000000, y: 0.000000, z: -135.000000}>\", 'mesh_rot': \"<Struct 'Rotator' (0x00000189276FA198) {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>\", 'mesh_scale': \"<Struct 'Vector' (0x00000189276FA1B0) {x: 1.500000, y: 1.500000, z: 1.500000}>\", 'anim': \"<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>\", 'cap_hh': 132.0, 'cap_r': 51.0}",
+    "parent {'class': 'BP_MainCharCoverParent_C', 'actor_scale': \"<Struct 'Vector' (0x00000188DAA9E8B8) {x: 1.000000, y: 1.000000, z: 1.000000}>\", 'mesh': '/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover', 'mesh_loc': \"<Struct 'Vector' (0x000001892AB30180) {x: 0.000000, y: 0.000000, z: -88.000000}>\", 'mesh_rot': \"<Struct 'Rotator' (0x000001892AB30198) {pitch: 0.000000, yaw: -90.000183, roll: 0.000000}>\", 'mesh_scale': \"<Struct 'Vector' (0x000001892AB301B0) {x: 1.000000, y: 1.000000, z: 1.000000}>\", 'anim': \"<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>\", 'cap_hh': 88.0, 'cap_r': 34.0}"
+  ],
+  "errors": [],
+  "parent": {
+    "class": "BP_MainCharCoverParent_C",
+    "actor_scale": "<Struct 'Vector' (0x00000188DAA9E8B8) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "mesh_loc": "<Struct 'Vector' (0x000001892AB30180) {x: 0.000000, y: 0.000000, z: -88.000000}>",
+    "mesh_rot": "<Struct 'Rotator' (0x000001892AB30198) {pitch: 0.000000, yaw: -90.000183, roll: 0.000000}>",
+    "mesh_scale": "<Struct 'Vector' (0x000001892AB301B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x0000018912C6B600) Class 'AnimBlueprintGeneratedClass'>",
+    "cap_hh": 88.0,
+    "cap_r": 34.0
+  },
+  "pursuer_actor": {
+    "label": "BP_GiantPursuer",
+    "class": "BP_GiantPursuer_C",
+    "loc": "<Struct 'Vector' (0x00000188DAA9FD08) {x: 955.828979, y: -1640.863746, z: 253.988486}>",
+    "rot": "<Struct 'Rotator' (0x00000188DAA9FD08) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "scale": "<Struct 'Vector' (0x00000188DAA9FD08) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+  }
+}

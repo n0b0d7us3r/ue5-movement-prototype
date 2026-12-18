@@ -1,0 +1,64 @@
+{
+  "steps": [
+    "add_off=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_11' (0x000001DA21224C80) Class 'K2Node_CallFunction'> mul_vec=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_PromotableOperator_3' (0x000001DA21224200) Class 'K2Node_PromotableOperator'> mul_spd=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_PromotableOperator_2' (0x000001DA21223000) Class 'K2Node_PromotableOperator'>",
+    "connect tick->offset -> True",
+    "connect offset->move -> True",
+    "set idx=0",
+    "connect pawn->getgoal -> True",
+    "connect goal->A -> True",
+    "connect self->B -> True",
+    "connect sub->norm -> True",
+    "set tol=0.0001",
+    "connect dt->mul -> True",
+    "set speed=161.0",
+    "connect norm->mulvec.A -> True",
+    "connect spd->mulvec.B -> True",
+    "connect off->delta -> True",
+    "set sweep=true",
+    "set teleport=false",
+    "connect ctrl -> True",
+    "connect goal -> True",
+    "compile=True saved=True",
+    "chain=['Add Actor World Offset', 'SimpleMoveToActor'] delta_ok=True",
+    "offset smoke dist=50.0 (start=<Struct 'Vector' (0x000001D9DD2733A8) {x: 705.828979, y: -1790.863746, z: 220.988486}> end=<Struct 'Vector' (0x000001D9DD2733F8) {x: 755.828979, y: -1790.863746, z: 220.988486}>)",
+    "PASS=True has_offset=True delta=True smoke=True move=True"
+  ],
+  "errors": [],
+  "verify": {
+    "add_off_pins": [
+      "execute",
+      "self",
+      "DeltaLocation",
+      "bSweep",
+      "bTeleport",
+      "then",
+      "SweepHitResult"
+    ],
+    "mul_vec_pins": [
+      "A",
+      "B",
+      "ReturnValue"
+    ],
+    "mul_spd_pins": [
+      "A",
+      "B",
+      "ReturnValue"
+    ],
+    "norm_pins": [
+      "A",
+      "Tolerance",
+      "ReturnValue"
+    ],
+    "delta_links": [
+      "vector * vector.ReturnValue"
+    ],
+    "chain": [
+      "Add Actor World Offset",
+      "SimpleMoveToActor"
+    ],
+    "offset_delta_ok": true,
+    "offset_smoke_dist": 50.0,
+    "bounds_x": 13873.423828125
+  },
+  "pass": true
+}

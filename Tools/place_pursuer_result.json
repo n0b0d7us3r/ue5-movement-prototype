@@ -1,0 +1,33 @@
+{
+  "steps": [
+    "CDO standing=True rot={'pitch': 0.0, 'yaw': -90.00018310546875, 'roll': 0.0}",
+    "Nav after restore: [{'label': 'RecastNavMesh0', 'r': 35.0, 'h': 144.0}]",
+    "Placed at <Struct 'Vector' (0x0000014E79A9F2B8) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "Saved",
+    "PASS=True"
+  ],
+  "errors": [],
+  "verify": {
+    "cdo_rot": {
+      "pitch": 0.0,
+      "yaw": -90.00018310546875,
+      "roll": 0.0
+    },
+    "cdo_scale": "<Struct 'Vector' (0x0000014EBDADA1B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "cdo_cap": [
+      85.0,
+      35.0
+    ],
+    "nav": [
+      {
+        "label": "RecastNavMesh0",
+        "r": 35.0,
+        "h": 144.0
+      }
+    ],
+    "spawn": "<Struct 'Vector' (0x0000014E79A9F2B8) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "standing_ok": true,
+    "nav_ok": true
+  },
+  "pass": true
+}

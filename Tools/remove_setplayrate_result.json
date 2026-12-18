@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "remaining=['\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick', 'float * float', 'MakeRotator', 'Add Actor World Rotation', 'GetActorForwardVector', 'AddMovementInput']"
+  ],
+  "errors": [],
+  "remaining": [
+    "\u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick",
+    "float * float",
+    "MakeRotator",
+    "Add Actor World Rotation",
+    "GetActorForwardVector",
+    "AddMovementInput"
+  ],
+  "pass": true
+}

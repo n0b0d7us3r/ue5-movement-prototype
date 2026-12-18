@@ -1,0 +1,89 @@
+{
+  "bounds": [
+    {
+      "label": "NavMesh",
+      "class": "NavMeshBoundsVolume",
+      "loc": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": "<Struct 'Rotator' (0x000002C8F62523B8) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "brush_builder": "<Object '/Game/Voyager/Demo/Levels/LevelCover.LevelCover:PersistentLevel.NavMesh.CubeBuilder_1' (0x000002C94DD29D80) Class 'CubeBuilder'>",
+      "sprite_scale": "1.0",
+      "root_class": "BrushComponent",
+      "relative_scale": "<Struct 'Vector' (0x000002C94E1A2BB0) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    }
+  ],
+  "nav": [
+    {
+      "label": "RecastNavMesh0",
+      "class": "RecastNavMesh",
+      "loc": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "rot": "<Struct 'Rotator' (0x000002C8F627F498) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "sprite_scale": "1.0",
+      "root_class": "SceneComponent",
+      "relative_scale": "<Struct 'Vector' (0x000002C94E49F7B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+      "agent_radius": 35.0,
+      "agent_height": 144.0,
+      "tile_size_uu": 1000.0
+    }
+  ],
+  "tests": [
+    {
+      "name": "origin",
+      "in": "<Struct 'Vector' (0x000002C8F6251DC8) {x: 0.000000, y: 0.000000, z: 100.000000}>",
+      "out": "None",
+      "ok": false
+    },
+    {
+      "name": "pursuer_xy_floor",
+      "in": "<Struct 'Vector' (0x000002C8F627F538) {x: 755.800000, y: -1740.800000, z: 140.000000}>",
+      "out": "None",
+      "ok": false
+    },
+    {
+      "name": "pursuer_center",
+      "in": "<Struct 'Vector' (0x000002C8F627F588) {x: 755.800000, y: -1740.800000, z: 221.000000}>",
+      "out": "None",
+      "ok": false
+    },
+    {
+      "name": "player_start",
+      "in": "<Struct 'Vector' (0x000002C8F627F5D8) {x: 255.800000, y: -2140.800000, z: 134.000000}>",
+      "out": "None",
+      "ok": false
+    },
+    {
+      "name": "mid",
+      "in": "<Struct 'Vector' (0x000002C8F627F628) {x: 500.000000, y: -1900.000000, z: 150.000000}>",
+      "out": "None",
+      "ok": false
+    }
+  ],
+  "errors": [],
+  "steps": [
+    "NavMeshBoundsVolume NavMesh scale={'x': 1.0, 'y': 1.0, 'z': 1.0} loc={'x': 0.0, 'y': 0.0, 'z': 0.0}",
+    "RecastNavMesh RecastNavMesh0 scale={'x': 1.0, 'y': 1.0, 'z': 1.0} loc={'x': 0.0, 'y': 0.0, 'z': 0.0}"
+  ],
+  "path_floor": {
+    "valid": false,
+    "partial": false,
+    "len": null
+  },
+  "random_nav_point": "None"
+}

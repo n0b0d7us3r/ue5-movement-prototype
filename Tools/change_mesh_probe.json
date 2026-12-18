@@ -1,0 +1,105 @@
+{
+  "refs": [
+    {
+      "name": "IA_ChangeMesh",
+      "path": "/Game/Voyager/Inputs/DigitalBoolInputActions/IA_ChangeMesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001EF0705493C) {package_name: \"/Script/EnhancedInput\", asset_name: \"InputAction\"}>"
+    }
+  ],
+  "imc_change_mesh": [
+    {
+      "imc": "/Game/Voyager/Inputs/IMC_Default",
+      "index": 2,
+      "action": "IA_ChangeMesh",
+      "key": "M"
+    },
+    {
+      "imc": "/Game/Voyager/Inputs/IMC_Default",
+      "index": 39,
+      "action": "IA_ChangeMesh",
+      "key": "Gamepad_FaceButton_Top"
+    },
+    {
+      "imc": "/Game/Voyager/Inputs/IMC_Cover",
+      "index": 43,
+      "action": "IA_ChangeMesh",
+      "key": "M"
+    },
+    {
+      "imc": "/Game/Voyager/Inputs/IMC_Cover",
+      "index": 44,
+      "action": "IA_ChangeMesh",
+      "key": "Gamepad_FaceButton_Top"
+    }
+  ],
+  "gamemode": {
+    "loaded": true,
+    "cdo": "<Object '/Game/Voyager/Blueprints/GameModes/BP_TestGameMode.Default__BP_TestGameMode_C' (0x000001EF20575A00) Class 'BP_TestGameMode_C'>",
+    "default_pawn_class": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn.BP_MainCharCoverNovaborn_C' (0x000001EF25866200) Class 'BlueprintGeneratedClass'>",
+    "interesting_attrs": [
+      {
+        "name": "default_pawn_class",
+        "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn.BP_MainCharCoverNovaborn_C' (0x000001EF25866200) Class 'BlueprintGeneratedClass'>"
+      },
+      {
+        "name": "spawn_collision_handling_method",
+        "val": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+      }
+    ]
+  },
+  "errors": [],
+  "chars": [
+    {
+      "path": "/Game/Voyager/Blueprints/Characters/BP_MainCharCoverParent",
+      "props": [
+        {
+          "name": "initial_skeletal_mesh",
+          "val": "None"
+        },
+        {
+          "name": "mesh",
+          "val": "<Object '/Game/Voyager/Blueprints/Characters/BP_MainCharCoverParent.Default__BP_MainCharCoverParent_C:CharacterMesh0' (0x000001EF1D6AC800) Class 'SkeletalMeshComponent'>"
+        }
+      ]
+    },
+    {
+      "path": "/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn",
+      "props": [
+        {
+          "name": "initial_skeletal_mesh",
+          "val": "None"
+        },
+        {
+          "name": "mesh",
+          "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn.Default__BP_MainCharCoverNovaborn_C:CharacterMesh0' (0x000001EF2590C800) Class 'SkeletalMeshComponent'>"
+        }
+      ]
+    },
+    {
+      "path": "/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCover_UE5M",
+      "props": [
+        {
+          "name": "initial_skeletal_mesh",
+          "val": "None"
+        },
+        {
+          "name": "mesh",
+          "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCover_UE5M.Default__BP_MainCharCover_UE5M_C:CharacterMesh0' (0x000001EF1CB5A000) Class 'SkeletalMeshComponent'>"
+        }
+      ]
+    },
+    {
+      "path": "/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCover_UE4M",
+      "props": [
+        {
+          "name": "initial_skeletal_mesh",
+          "val": "None"
+        },
+        {
+          "name": "mesh",
+          "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCover_UE4M.Default__BP_MainCharCover_UE4M_C:CharacterMesh0' (0x000001EF25903C00) Class 'SkeletalMeshComponent'>"
+        }
+      ]
+    }
+  ]
+}

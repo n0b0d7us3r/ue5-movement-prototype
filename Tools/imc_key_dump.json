@@ -1,0 +1,715 @@
+{
+  "IMC_Default": {
+    "path": "/Game/Voyager/Inputs/IMC_Default",
+    "source": "default_key_mappings.mappings",
+    "mappings": [
+      {
+        "action": "IA_Aim",
+        "keys": [
+          "Gamepad_LeftTriggerAxis"
+        ]
+      },
+      {
+        "action": "IA_Aim",
+        "keys": [
+          "RightMouseButton"
+        ]
+      },
+      {
+        "action": "IA_ChangeMesh",
+        "keys": [
+          "M"
+        ]
+      },
+      {
+        "action": "IA_ChangeViewmode",
+        "keys": [
+          "V"
+        ]
+      },
+      {
+        "action": "IA_ChangeWeapon",
+        "keys": [
+          "MouseWheelAxis"
+        ]
+      },
+      {
+        "action": "IA_Crouch",
+        "keys": [
+          "C"
+        ]
+      },
+      {
+        "action": "IA_Crouch",
+        "keys": [
+          "Gamepad_FaceButton_Right"
+        ]
+      },
+      {
+        "action": "IA_Fire",
+        "keys": [
+          "Gamepad_RightTrigger"
+        ]
+      },
+      {
+        "action": "IA_Fire",
+        "keys": [
+          "LeftMouseButton"
+        ]
+      },
+      {
+        "action": "IA_Interact",
+        "keys": [
+          "E"
+        ]
+      },
+      {
+        "action": "IA_Interact",
+        "keys": [
+          "Gamepad_FaceButton_Left"
+        ]
+      },
+      {
+        "action": "IA_Jump",
+        "keys": [
+          "LeftControl"
+        ]
+      },
+      {
+        "action": "IA_Reload",
+        "keys": [
+          "R"
+        ]
+      },
+      {
+        "action": "IA_Reload",
+        "keys": [
+          "Gamepad_RightShoulder"
+        ]
+      },
+      {
+        "action": "IA_Sprint",
+        "keys": [
+          "Gamepad_LeftThumbstick"
+        ]
+      },
+      {
+        "action": "IA_Sprint",
+        "keys": [
+          "LeftShift"
+        ]
+      },
+      {
+        "action": "IA_SwitchToPrimaryWeapon",
+        "keys": [
+          "Gamepad_DPad_Left"
+        ]
+      },
+      {
+        "action": "IA_SwitchToPrimaryWeapon",
+        "keys": [
+          "One"
+        ]
+      },
+      {
+        "action": "IA_SwitchToSecondaryWeapon",
+        "keys": [
+          "Gamepad_DPad_Right"
+        ]
+      },
+      {
+        "action": "IA_SwitchToSecondaryWeapon",
+        "keys": [
+          "Two"
+        ]
+      },
+      {
+        "action": "IA_TossGrenade",
+        "keys": [
+          "G"
+        ]
+      },
+      {
+        "action": "IA_TossGrenade",
+        "keys": [
+          "Gamepad_RightThumbstick"
+        ]
+      },
+      {
+        "action": "IA_MouseRight",
+        "keys": [
+          "Gamepad_RightX"
+        ]
+      },
+      {
+        "action": "IA_MouseRight",
+        "keys": [
+          "MouseX"
+        ]
+      },
+      {
+        "action": "IA_MouseUp",
+        "keys": [
+          "Gamepad_RightY"
+        ]
+      },
+      {
+        "action": "IA_MouseUp",
+        "keys": [
+          "MouseY"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "Gamepad_LeftY"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "Gamepad_LeftX"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "S"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "W"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "A"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "D"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "P"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "Escape"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "Gamepad_Special_Right"
+        ]
+      },
+      {
+        "action": "IA_HolsterWeapon",
+        "keys": [
+          "H"
+        ]
+      },
+      {
+        "action": "IA_SlowMotionToggle",
+        "keys": [
+          "Z"
+        ]
+      },
+      {
+        "action": "IA_Cover",
+        "keys": [
+          "SpaceBar"
+        ]
+      },
+      {
+        "action": "IA_Cover",
+        "keys": [
+          "Gamepad_FaceButton_Bottom"
+        ]
+      },
+      {
+        "action": "IA_ChangeMesh",
+        "keys": [
+          "Gamepad_FaceButton_Top"
+        ]
+      }
+    ]
+  },
+  "IMC_Cover": {
+    "path": "/Game/Voyager/Inputs/IMC_Cover",
+    "source": "default_key_mappings.mappings",
+    "mappings": [
+      {
+        "action": "IA_AimCover",
+        "keys": [
+          "Gamepad_LeftTriggerAxis"
+        ]
+      },
+      {
+        "action": "IA_AimCover",
+        "keys": [
+          "RightMouseButton"
+        ]
+      },
+      {
+        "action": "IA_ChangeViewmode",
+        "keys": [
+          "V"
+        ]
+      },
+      {
+        "action": "IA_ChangeWeapon",
+        "keys": [
+          "MouseWheelAxis"
+        ]
+      },
+      {
+        "action": "IA_Crouch",
+        "keys": [
+          "C"
+        ]
+      },
+      {
+        "action": "IA_Crouch",
+        "keys": [
+          "Gamepad_FaceButton_Top"
+        ]
+      },
+      {
+        "action": "IA_Fire",
+        "keys": [
+          "Gamepad_RightTrigger"
+        ]
+      },
+      {
+        "action": "IA_Fire",
+        "keys": [
+          "LeftMouseButton"
+        ]
+      },
+      {
+        "action": "IA_Interact",
+        "keys": [
+          "E"
+        ]
+      },
+      {
+        "action": "IA_Interact",
+        "keys": [
+          "Gamepad_FaceButton_Left"
+        ]
+      },
+      {
+        "action": "IA_PlayerScreen",
+        "keys": [
+          "Gamepad_Special_Left"
+        ]
+      },
+      {
+        "action": "IA_PlayerScreen",
+        "keys": [
+          "Tab"
+        ]
+      },
+      {
+        "action": "IA_PrimaryAbility",
+        "keys": [
+          "Gamepad_DPad_Up"
+        ]
+      },
+      {
+        "action": "IA_PrimaryAbility",
+        "keys": [
+          "Three"
+        ]
+      },
+      {
+        "action": "IA_SecondaryAbility",
+        "keys": [
+          "Four"
+        ]
+      },
+      {
+        "action": "IA_SecondaryAbility",
+        "keys": [
+          "Gamepad_DPad_Down"
+        ]
+      },
+      {
+        "action": "IA_Reload",
+        "keys": [
+          "R"
+        ]
+      },
+      {
+        "action": "IA_Reload",
+        "keys": [
+          "Gamepad_RightShoulder"
+        ]
+      },
+      {
+        "action": "IA_SwitchToPrimaryWeapon",
+        "keys": [
+          "Gamepad_DPad_Left"
+        ]
+      },
+      {
+        "action": "IA_SwitchToPrimaryWeapon",
+        "keys": [
+          "One"
+        ]
+      },
+      {
+        "action": "IA_SwitchToSecondaryWeapon",
+        "keys": [
+          "Gamepad_DPad_Right"
+        ]
+      },
+      {
+        "action": "IA_SwitchToSecondaryWeapon",
+        "keys": [
+          "Two"
+        ]
+      },
+      {
+        "action": "IA_TossGrenade",
+        "keys": [
+          "G"
+        ]
+      },
+      {
+        "action": "IA_TossGrenade",
+        "keys": [
+          "Gamepad_RightThumbstick"
+        ]
+      },
+      {
+        "action": "IA_UseMedkit",
+        "keys": [
+          "Gamepad_FaceButton_Bottom"
+        ]
+      },
+      {
+        "action": "IA_UseMedkit",
+        "keys": [
+          "T"
+        ]
+      },
+      {
+        "action": "IA_MouseRight",
+        "keys": [
+          "Gamepad_RightX"
+        ]
+      },
+      {
+        "action": "IA_MouseRight",
+        "keys": [
+          "MouseX"
+        ]
+      },
+      {
+        "action": "IA_MouseUp",
+        "keys": [
+          "Gamepad_RightY"
+        ]
+      },
+      {
+        "action": "IA_MouseUp",
+        "keys": [
+          "MouseY"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "Gamepad_LeftY"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "Gamepad_LeftX"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "S"
+        ]
+      },
+      {
+        "action": "IA_MoveForward",
+        "keys": [
+          "W"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "A"
+        ]
+      },
+      {
+        "action": "IA_MoveRight",
+        "keys": [
+          "D"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "P"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "Escape"
+        ]
+      },
+      {
+        "action": "IA_PauseGame",
+        "keys": [
+          "Gamepad_Special_Right"
+        ]
+      },
+      {
+        "action": "IA_SaveGame",
+        "keys": [
+          "Five"
+        ]
+      },
+      {
+        "action": "IA_LoadGame",
+        "keys": [
+          "Nine"
+        ]
+      },
+      {
+        "action": "IA_LeaveCover",
+        "keys": [
+          "SpaceBar"
+        ]
+      },
+      {
+        "action": "IA_LeaveCover",
+        "keys": [
+          "Gamepad_FaceButton_Bottom"
+        ]
+      },
+      {
+        "action": "IA_ChangeMesh",
+        "keys": [
+          "M"
+        ]
+      },
+      {
+        "action": "IA_ChangeMesh",
+        "keys": [
+          "Gamepad_FaceButton_Top"
+        ]
+      }
+    ]
+  },
+  "cover_related": [
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Aim",
+      "keys": [
+        "Gamepad_LeftTriggerAxis"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Aim",
+      "keys": [
+        "RightMouseButton"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Crouch",
+      "keys": [
+        "C"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Crouch",
+      "keys": [
+        "Gamepad_FaceButton_Right"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Fire",
+      "keys": [
+        "Gamepad_RightTrigger"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Fire",
+      "keys": [
+        "LeftMouseButton"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Interact",
+      "keys": [
+        "E"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Interact",
+      "keys": [
+        "Gamepad_FaceButton_Left"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Jump",
+      "keys": [
+        "LeftControl"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Reload",
+      "keys": [
+        "R"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Reload",
+      "keys": [
+        "Gamepad_RightShoulder"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Sprint",
+      "keys": [
+        "Gamepad_LeftThumbstick"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Sprint",
+      "keys": [
+        "LeftShift"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Cover",
+      "keys": [
+        "SpaceBar"
+      ]
+    },
+    {
+      "imc": "IMC_Default",
+      "action": "IA_Cover",
+      "keys": [
+        "Gamepad_FaceButton_Bottom"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_AimCover",
+      "keys": [
+        "Gamepad_LeftTriggerAxis"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_AimCover",
+      "keys": [
+        "RightMouseButton"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Crouch",
+      "keys": [
+        "C"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Crouch",
+      "keys": [
+        "Gamepad_FaceButton_Top"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Fire",
+      "keys": [
+        "Gamepad_RightTrigger"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Fire",
+      "keys": [
+        "LeftMouseButton"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Interact",
+      "keys": [
+        "E"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Interact",
+      "keys": [
+        "Gamepad_FaceButton_Left"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Reload",
+      "keys": [
+        "R"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_Reload",
+      "keys": [
+        "Gamepad_RightShoulder"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_LeaveCover",
+      "keys": [
+        "SpaceBar"
+      ]
+    },
+    {
+      "imc": "IMC_Cover",
+      "action": "IA_LeaveCover",
+      "keys": [
+        "Gamepad_FaceButton_Bottom"
+      ]
+    }
+  ]
+}

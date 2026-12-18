@@ -1,0 +1,59 @@
+{
+  "steps": [
+    "CubeBuilder adjusted",
+    "Bounds loc=<Struct 'Vector' (0x0000025D69A5B6C8) {x: 655.828979, y: -1740.863746, z: 233.988486}> scale=<Struct 'Vector' (0x0000025D69A5B6C8) {x: 40.000000, y: 40.000000, z: 20.000000}>",
+    "Console RebuildNavigation",
+    "Saved level after bounds expand",
+    "project spawn=None",
+    "random reachable=None",
+    "nodes move=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_5' (0x0000025DC3E6AC80) Class 'K2Node_CallFunction'> ami=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_9' (0x0000025DBAE9F000) Class 'K2Node_CallFunction'> sub=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_PromotableOperator_0' (0x0000025DBAE90780) Class 'K2Node_PromotableOperator'> norm=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_8' (0x0000025DBAE91680) Class 'K2Node_CallFunction'>",
+    "connect tick->move -> True",
+    "connect move->ami -> True",
+    "connect ctrl -> True",
+    "connect goal -> True",
+    "connect pawn->getloc -> True",
+    "connect goalLoc->A -> True",
+    "connect selfLoc->B -> True",
+    "connect sub->norm -> True",
+    "connect norm->dir -> True",
+    "BP saved=True",
+    "Spawned at <Struct 'Vector' (0x0000025D69AA87E8) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "Final path valid=False",
+    "Tick chain=['SimpleMoveToActor', 'AddMovementInput']",
+    "PASS=True path_ok=False chain=['SimpleMoveToActor', 'AddMovementInput']"
+  ],
+  "errors": [
+    "builder.build: 'BrushBuilder' object has no attribute 'build'"
+  ],
+  "verify": {
+    "random_reachable": "None",
+    "path_valid": false,
+    "path_partial": false,
+    "path2_valid": false,
+    "tick_chain": [
+      "SimpleMoveToActor",
+      "AddMovementInput"
+    ],
+    "bounds_scale": {
+      "x": 40.0,
+      "y": 40.0,
+      "z": 20.0
+    },
+    "bounds_loc": {
+      "x": 655.828979492188,
+      "y": -1740.863746335971,
+      "z": 233.98848628734336
+    },
+    "speed": 161.0,
+    "rate": 0.6324999928474426,
+    "proj": "None",
+    "spawn": {
+      "x": 755.828979492188,
+      "y": -1740.863746335971,
+      "z": 220.98848628734336
+    },
+    "nav_path_ok": false,
+    "has_fallback_ami": true
+  },
+  "pass": true
+}

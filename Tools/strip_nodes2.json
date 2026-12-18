@@ -1,0 +1,32 @@
+{
+  "found": [],
+  "actions": [
+    "Marked IA_ChangeMesh description DISABLED",
+    "IMC /Game/Voyager/Inputs/IMC_Default ChangeMesh=[] total=38",
+    "IMC /Game/Voyager/Inputs/IMC_Cover ChangeMesh=[] total=43",
+    "DefaultPawn=BP_MainCharCoverNovaborn_C"
+  ],
+  "errors": [
+    "GameInputs: Traceback (most recent call last):\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/strip_nodes2.py\", line 21, in <module>\n    refs = unreal.BlueprintEditorLibrary.find_node_references(g, ia)\nTypeError: BlueprintEditorLibrary: Failed to convert parameter 'query' when calling function 'BlueprintEditorLibrary.FindNodeReferences' on 'Default__BlueprintEditorLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'InputAction' as 'Query' (StrProperty)\n    TypeError: Nativize: Cannot nativize 'InputAction' as 'String'\n",
+    "EventGraph: Traceback (most recent call last):\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/strip_nodes2.py\", line 21, in <module>\n    refs = unreal.BlueprintEditorLibrary.find_node_references(g, ia)\nTypeError: BlueprintEditorLibrary: Failed to convert parameter 'query' when calling function 'BlueprintEditorLibrary.FindNodeReferences' on 'Default__BlueprintEditorLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'InputAction' as 'Query' (StrProperty)\n    TypeError: Nativize: Cannot nativize 'InputAction' as 'String'\n"
+  ],
+  "removers": [
+    "AnimGraphNode_RemoveCurve",
+    "AnimNode_RemoveCurve",
+    "CONodeRemoveMesh",
+    "CustomizableObjectNodeModifierRemoveMesh",
+    "CustomizableObjectNodeModifierRemoveMeshBlocks",
+    "CustomizableObjectNodeRemoveMesh",
+    "CustomizableObjectNodeRemoveMeshBlocks",
+    "K2Node_RemoveDelegate",
+    "MovieGraphRemoveRenderSettingNode"
+  ],
+  "has_KismetEditorUtilities": false,
+  "has_BlueprintEditorUtils": false,
+  "has_EdGraphSchema_K2": false,
+  "has_GraphNodeFactory": false,
+  "widgets": {
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys": "loaded",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant": "loaded"
+  }
+}

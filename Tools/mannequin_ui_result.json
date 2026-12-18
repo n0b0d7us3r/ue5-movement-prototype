@@ -1,0 +1,36 @@
+{
+  "steps": [
+    "UE4M mesh=/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "Saved BP_TestGameMode=True DefaultPawn=BP_MainCharCover_UE4M_C"
+  ],
+  "errors": [
+    "no tree for /Game/Voyager/Blueprints/WidgetBP/WB_GameKeys",
+    "no tree for /Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant"
+  ],
+  "widgets": {
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys": {
+      "path": "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys",
+      "removed": [],
+      "matched": [],
+      "all_texts": [],
+      "tree": "None"
+    },
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant": {
+      "path": "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant",
+      "removed": [],
+      "matched": [],
+      "all_texts": [],
+      "tree": "None"
+    }
+  },
+  "verify": {
+    "default_pawn": "BP_MainCharCover_UE4M_C",
+    "default_mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys": {
+      "leftover_change_mesh": []
+    },
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant": {
+      "leftover_change_mesh": []
+    }
+  }
+}

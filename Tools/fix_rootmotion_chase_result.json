@@ -1,0 +1,26 @@
+{
+  "steps": [
+    "walk {'path': '/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk', 'enable_root_motion': False, 'force_root_lock': False, 'root_motion_root_lock': <RootMotionRootLock.REF_POSE: 0>, 'additive_anim_type': <AdditiveAnimationType.AAT_NONE: 0>, 'rate_scale': 1.0, 'looping': \"ERR:AnimSequence: Failed to find property 'looping' for attribute 'looping' on 'AnimSequence'\", 'rm_props': []}",
+    "idle {'path': '/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonIdle.Anim_ThirdPersonIdle', 'enable_root_motion': False, 'force_root_lock': False, 'root_motion_root_lock': <RootMotionRootLock.REF_POSE: 0>, 'additive_anim_type': <AdditiveAnimationType.AAT_NONE: 0>, 'rate_scale': 1.0, 'looping': \"ERR:AnimSequence: Failed to find property 'looping' for attribute 'looping' on 'AnimSequence'\", 'rm_props': []}",
+    "set walk.enable_root_motion=False now=False",
+    "set walk.force_root_lock=False now=False",
+    "set idle.enable_root_motion=False now=False",
+    "set idle.force_root_lock=False now=False",
+    "PASS=True"
+  ],
+  "errors": [
+    "rm mode: SkeletalMeshComponent: Failed to find property 'root_motion_mode' for attribute 'root_motion_mode' on 'SkeletalMeshComponent'"
+  ],
+  "verify": {
+    "chain": [
+      "AddMovementInput",
+      "AddMovementInput"
+    ],
+    "walk_rm_after": false,
+    "mesh_rm_mode": "SkeletalMeshComponent: Failed to find property 'root_motion_mode' for attribute 'root_motion_mode' on 'SkeletalMeshComponent'"
+  },
+  "walk": {
+    "path": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "enable_root_motion": false,
+    "force_root_lock": false,
+    "root_motion_root_lock": 

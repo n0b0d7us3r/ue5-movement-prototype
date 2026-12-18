@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "add_off=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_11' (0x000001F27A175400) Class 'K2Node_CallFunction'> move=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_13' (0x000001F27A175700) Class 'K2Node_CallFunction'> norm=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_10' (0x000001F27A174F80) Class 'K2Node_CallFunction'>",
+    "make_rot=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_0' (0x000001F282A15B80) Class 'K2Node_CallFunction'> set_rot=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_1' (0x000001F282A18280) Class 'K2Node_CallFunction'>",
+    "connect off->setrot -> True",
+    "connect setrot->move -> True",
+    "connect norm->MakeRot.X -> True",
+    "connect rot->set -> True",
+    "PASS=True chain=['Add Actor World Offset', 'Set Actor Rotation', 'SimpleMoveToActor']"
+  ],
+  "errors": [],
+  "verify": {
+    "chain": [
+      "Add Actor World Offset",
+      "Set Actor Rotation",
+      "SimpleMoveToActor"
+    ]
+  },
+  "pass": true
+}

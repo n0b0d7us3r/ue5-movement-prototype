@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "checks": {
+    "/Game/Voyager/Inputs/IMC_Default": true,
+    "/Game/Voyager/Inputs/IMC_Cover": true,
+    "/Game/Voyager/Inputs/DigitalBoolInputActions/IA_Cover": true,
+    "/Game/Voyager/Inputs/DigitalBoolInputActions/IA_LeaveCover": true,
+    "/Game/Voyager/Inputs/DigitalBoolInputActions/IA_AimCover": true,
+    "/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCover_UE5M": true,
+    "/Game/Voyager/Blueprints/GameModes/BP_TestGameMode": true,
+    "/Game/Voyager/Demo/Levels/LevelCover": true,
+    "/Game/Voyager/Blueprints/BP_CoverSystem": true,
+    "/Game/Voyager/Blueprints/BP_CoverPlane": true
+  },
+  "errors": [],
+  "IA_Cover_keys": [
+    "SpaceBar",
+    "Gamepad_FaceButton_Bottom"
+  ],
+  "game_name": "VoyagerCoverTest"
+}

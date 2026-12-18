@@ -1,0 +1,31 @@
+{
+  "steps": [
+    "PLAY_RATE=0.55 WALK_SPEED=140.0 YAW_RATE=12.340629433586962",
+    "animation_mode=<AnimationMode.ANIMATION_SINGLE_NODE: 1> data=<Struct 'SingleAnimationPlayData' (0x0000020B181DD330) {anim_to_play: \"/Script/Engine.AnimSequence'/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk'\", saved_looping: True, saved_playing: True, saved_position: 0.000000, saved_play_rate: 0.550000}>",
+    "max_walk_speed=140.0",
+    "Updated yaw_rate pin 37.0 -> 12.341",
+    "BeginPlay node=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_4' (0x0000020B1510CA80) Class 'K2Node_Event'>",
+    "get_mesh=None play=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_7' (0x0000020B25DC2400) Class 'K2Node_CallFunction'>",
+    "BeginPlay->PlayAnimation True",
+    "PlayAnimation anim pin=/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "set_rate pins=['execute', 'self', 'Rate', 'then']",
+    "Play->SetPlayRate True",
+    "SetPlayRate=0.55",
+    "Saved BP=True",
+    "Removed old pursuer",
+    "Respawned at <Struct 'Vector' (0x0000020B00C0DC38) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "PASS=True verify={'animation_mode': '<AnimationMode.ANIMATION_SINGLE_NODE: 1>', 'anim_class': 'None', 'anim_to_play': '/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk', 'play_rate': 0.550000011920929, 'looping': True, 'playing': True, 'max_walk_speed': 140.0, 'yaw_rate': 12.340629433586962}"
+  ],
+  "errors": [],
+  "verify": {
+    "animation_mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+    "anim_class": "None",
+    "anim_to_play": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "play_rate": 0.550000011920929,
+    "looping": true,
+    "playing": true,
+    "max_walk_speed": 140.0,
+    "yaw_rate": 12.340629433586962
+  },
+  "pass": true
+}

@@ -1,0 +1,38 @@
+{
+  "steps": [
+    "node: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay [K2Node_Event]",
+    "node: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 ActorBeginOverlap [K2Node_Event]",
+    "node: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick [K2Node_Event]",
+    "node: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 Tick [K2Node_Event]",
+    "node: GetController [K2Node_CallFunction]",
+    "node: GetPlayerPawn [K2Node_CallFunction]",
+    "node: SimpleMoveToActor [K2Node_CallFunction]",
+    "node: float * float [K2Node_PromotableOperator]",
+    "node: MakeRotator [K2Node_CallFunction]",
+    "node: Add Actor World Rotation [K2Node_CallFunction]",
+    "node: GetActorForwardVector [K2Node_CallFunction]",
+    "node: AddMovementInput [K2Node_CallFunction]",
+    "node: \u0421\u043e\u0431\u044b\u0442\u0438\u0435 BeginPlay [K2Node_Event]",
+    "node: PlayAnimation [K2Node_CallFunction]",
+    "node: SetPlayRate [K2Node_CallFunction]",
+    "Disconnected play node",
+    "Disconnected rate node",
+    "compile status=True",
+    "saved=True",
+    "PASS=True"
+  ],
+  "errors": [
+    "add_component_node: BlueprintEditorLibrary: Failed to convert parameter 'graph' when calling function 'BlueprintEditorLibrary.AddComponentNode' on 'Default__BlueprintEditorLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'Blueprint' as 'Graph' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'Blueprint' as 'Object' (allowed Class type: 'EdGraph')",
+    "GetMesh failed \u2014 disconnecting broken PlayAnimation"
+  ],
+  "verify": {
+    "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+    "anim_class": "None",
+    "anim": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk",
+    "rate": 0.550000011920929,
+    "speed": 140.0,
+    "get_mesh_ok": false,
+    "play_nodes": 1
+  },
+  "pass": true
+}

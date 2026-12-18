@@ -1,0 +1,44 @@
+{
+  "steps": [
+    "Pursuer CDO rot={'pitch': 0.0, 'yaw': -90.00018310546875, 'roll': 0.0}",
+    "Destroying RecastNavMesh-Default r=35.0 h=144.0",
+    "Bounds: NavMesh loc=<Struct 'Vector' (0x000001C707A8F858) {x: 0.000000, y: 0.000000, z: 0.000000}> scale=<Struct 'Vector' (0x000001C707A8F858) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "No EditorBuildUtils in unreal module",
+    "Console RebuildNavigation issued",
+    "Pursuers in level: [{'label': 'BP_GiantPursuer', 'loc': \"<Struct 'Vector' (0x000001C707A8F858) {x: 755.828979, y: -1740.863746, z: 220.988486}>\", 'rot': \"<Struct 'Rotator' (0x000001C707A8F858) {pitch: 0.000000, yaw: 67.259430, roll: -0.000000}>\", 'scale': \"<Struct 'Vector' (0x000001C707A8F858) {x: 1.000000, y: 1.000000, z: 1.000000}>\"}]",
+    "Level saved",
+    "Packages saved",
+    "PASS=False standing=True nav_ok=False"
+  ],
+  "errors": [
+    "spawn RecastNavMesh returned None"
+  ],
+  "verify": {
+    "mesh_rot": {
+      "pitch": 0.0,
+      "yaw": -90.00018310546875,
+      "roll": 0.0
+    },
+    "mesh_scale": "<Struct 'Vector' (0x000001C74BAEB5B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "cap": [
+      85.0,
+      35.0
+    ],
+    "destroyed_nav": 1,
+    "has_bounds": true,
+    "navsys": "NavigationSystemV1",
+    "nav": [],
+    "pursuers": [
+      {
+        "label": "BP_GiantPursuer",
+        "loc": "<Struct 'Vector' (0x000001C707A8F858) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+        "rot": "<Struct 'Rotator' (0x000001C707A8F858) {pitch: 0.000000, yaw: 67.259430, roll: -0.000000}>",
+        "scale": "<Struct 'Vector' (0x000001C707A8F858) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+      }
+    ],
+    "standing_ok": true,
+    "nav_ok": false
+  },
+  "nav_warnings": [],
+  "pass": false
+}

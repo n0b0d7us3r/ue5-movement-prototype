@@ -1,0 +1,91 @@
+{
+  "steps": [
+    "tick_nodes=2 broken=0",
+    "Movement OK speed=420",
+    "Anim+rot OK",
+    "tick K2Node_Event pins=['OutputDelegate', 'then', 'DeltaSeconds']",
+    "mul K2Node_PromotableOperator pins=['A', 'B', 'ReturnValue']",
+    "make_rot K2Node_CallFunction pins=['Roll', 'Pitch', 'Yaw', 'ReturnValue']",
+    "add_yaw K2Node_CallFunction pins=['execute', 'self', 'DeltaRotation', 'bSweep', 'bTeleport', 'then', 'SweepHitResult']",
+    "fwd K2Node_CallFunction pins=['self', 'ReturnValue']",
+    "ami K2Node_CallFunction pins=['execute', 'self', 'WorldDirection', 'ScaleValue', 'bForce', 'then']",
+    "connect tick->yaw -> True",
+    "connect yaw->ami -> True",
+    "connect dt->mul.A -> True",
+    "set_pin_value yaw_rate=37.0 (now 37.0)",
+    "connect mul->Yaw -> True",
+    "set_pin_value Pitch=0.0 (now 0.0)",
+    "set_pin_value Roll=0.0 (now 0.0)",
+    "connect rot->DeltaRotation -> True",
+    "set_pin_value bSweep=false (now false)",
+    "set_pin_value bTeleport=true (now true)",
+    "connect fwd->dir -> True",
+    "set_pin_value scale=1.0 (now 1.0)",
+    "set_pin_value bForce=false (now false)",
+    "Saved BP=True",
+    "WP 0 <Struct 'Vector' (0x000001C206A18108) {x: 1405.828979, y: -1740.863746, z: 220.988486}>",
+    "WP 1 <Struct 'Vector' (0x000001C206A181A8) {x: 755.828979, y: -1090.863746, z: 220.988486}>",
+    "WP 2 <Struct 'Vector' (0x000001C206A18108) {x: 105.828979, y: -1740.863746, z: 220.988486}>",
+    "WP 3 <Struct 'Vector' (0x000001C206A181A8) {x: 755.828979, y: -2390.863746, z: 220.988486}>",
+    "Pursuer at <Struct 'Vector' (0x000001C206A9EC28) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+    "Level saved via LevelEditorSubsystem",
+    "Packages saved",
+    "PASS=True"
+  ],
+  "errors": [
+    "break /Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_1: 'K2Node_CallFunction' object has no attribute 'break_all_node_links'",
+    "break /Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_2: 'K2Node_CallFunction' object has no attribute 'break_all_node_links'",
+    "tick break: 'K2Node_Event' object has no attribute 'break_all_node_links'",
+    "tick break: 'K2Node_Event' object has no attribute 'break_all_node_links'"
+  ],
+  "verify": {
+    "center": {
+      "x": 755.828979492188,
+      "y": -1740.863746335971,
+      "z": 220.98848628734336
+    },
+    "radius": 650.0,
+    "yaw_rate_deg": 37.0,
+    "expected_radius_from_speed": 650.3845242025561,
+    "waypoints": [
+      {
+        "i": 0,
+        "x": 1405.828979492188,
+        "y": -1740.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 1,
+        "x": 755.828979492188,
+        "y": -1090.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 2,
+        "x": 105.82897949218795,
+        "y": -1740.863746335971,
+        "z": 220.98848628734336
+      },
+      {
+        "i": 3,
+        "x": 755.8289794921878,
+        "y": -2390.863746335971,
+        "z": 220.98848628734336
+      }
+    ],
+    "spawn": {
+      "x": 755.828979492188,
+      "y": -1740.863746335971,
+      "z": 220.98848628734336
+    },
+    "mesh_rot": {
+      "pitch": 0.0,
+      "yaw": -90.00018310546875
+    },
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x000001C2424DA800) Class 'AnimBlueprintGeneratedClass'>",
+    "use_controller_yaw": false,
+    "max_walk_speed": 420.0
+  },
+  "broken": [],
+  "pass": true
+}

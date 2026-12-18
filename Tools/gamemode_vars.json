@@ -1,0 +1,321 @@
+{
+  "class": "<Object '/Game/Voyager/Blueprints/GameModes/BP_TestGameMode.BP_TestGameMode_C' (0x0000025F87AB4D00) Class 'BlueprintGeneratedClass'>",
+  "vars": [
+    {
+      "name": "default_pawn_class",
+      "type": "BlueprintGeneratedClass",
+      "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn.BP_MainCharCoverNovaborn_C' (0x0000025F90913100) Class 'BlueprintGeneratedClass'>"
+    },
+    {
+      "name": "spawn_collision_handling_method",
+      "type": "SpawnActorCollisionHandlingMethod",
+      "val": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+    },
+    {
+      "name": "spectator_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.SpectatorPawn' (0x00007FF442DAA030) Class 'Class'>"
+    }
+  ],
+  "new_vars": [],
+  "BlueprintEditorLibrary_methods": [
+    "add_component_node",
+    "add_function_graph",
+    "add_member_variable",
+    "can_user_access_class_variable",
+    "can_user_access_member_variable",
+    "change_member_variable_type",
+    "create_node_from_reference",
+    "find_event_graph",
+    "find_graph",
+    "find_node_references",
+    "find_node_references_from_pins",
+    "get_blueprint_variable_category",
+    "get_blueprint_variable_read_only",
+    "get_blueprint_variable_replication",
+    "get_blueprint_variable_tooltip",
+    "get_member_variable_type",
+    "get_node_anchor_name",
+    "get_node_category",
+    "get_node_comment",
+    "get_node_pos",
+    "get_node_reference",
+    "get_node_size",
+    "get_node_title",
+    "get_nodes_in_comment",
+    "is_node_comment_pinned",
+    "list_graph_names",
+    "list_graphs",
+    "list_member_variable_names",
+    "remove_function_graph",
+    "remove_graph",
+    "remove_unused_nodes",
+    "remove_unused_variables",
+    "rename_graph",
+    "replace_variable_references",
+    "set_blueprint_variable_category",
+    "set_blueprint_variable_expose_on_spawn",
+    "set_blueprint_variable_expose_to_cinematics",
+    "set_blueprint_variable_instance_editable",
+    "set_blueprint_variable_read_only",
+    "set_blueprint_variable_replication",
+    "set_blueprint_variable_tooltip",
+    "set_node_comment",
+    "set_node_comment_pinned",
+    "set_node_pos",
+    "set_node_size",
+    "upgrade_operator_nodes"
+  ],
+  "all_noncallable": [
+    {
+      "name": "actor_guid",
+      "type": "Guid",
+      "val": "<Struct 'Guid' (0x0000025F882E2050) {}>"
+    },
+    {
+      "name": "actor_instance_guid",
+      "type": "Guid",
+      "val": "<Struct 'Guid' (0x0000025F882E2060) {}>"
+    },
+    {
+      "name": "always_relevant",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "auto_destroy_when_finished",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "can_be_damaged",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "content_bundle_guid",
+      "type": "Guid",
+      "val": "<Struct 'Guid' (0x0000025F882E2070) {}>"
+    },
+    {
+      "name": "cover_system",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "custom_time_dilation",
+      "type": "float",
+      "val": "1.0"
+    },
+    {
+      "name": "default_pawn_class",
+      "type": "BlueprintGeneratedClass",
+      "val": "<Object '/Game/Voyager/Blueprints/Characters/ChildActors/BP_MainCharCoverNovaborn.BP_MainCharCoverNovaborn_C' (0x0000025F90913100) Class 'BlueprintGeneratedClass'>"
+    },
+    {
+      "name": "default_scene_root",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "enable_auto_lod_generation",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "find_camera_component_when_view_target",
+      "type": "bool",
+      "val": "True"
+    },
+    {
+      "name": "game_net_driver_replication_system",
+      "type": "ReplicationSystem",
+      "val": "<ReplicationSystem.DEFAULT: 0>"
+    },
+    {
+      "name": "game_session_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.GameSession' (0x00007FF442D7F830) Class 'Class'>"
+    },
+    {
+      "name": "game_state_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.GameStateBase' (0x00007FF442D7FD30) Class 'Class'>"
+    },
+    {
+      "name": "generate_overlap_events_during_level_streaming",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "gi",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "hidden",
+      "type": "bool",
+      "val": "True"
+    },
+    {
+      "name": "hud_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.HUD' (0x00007FF442D73030) Class 'Class'>"
+    },
+    {
+      "name": "initial_life_span",
+      "type": "float",
+      "val": "0.0"
+    },
+    {
+      "name": "instigator",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "is_spatially_loaded",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "life_span",
+      "type": "float",
+      "val": "0.0"
+    },
+    {
+      "name": "min_net_update_frequency",
+      "type": "float",
+      "val": "2.0"
+    },
+    {
+      "name": "net_cull_distance_squared",
+      "type": "float",
+      "val": "225000000.0"
+    },
+    {
+      "name": "net_dormancy",
+      "type": "NetDormancy",
+      "val": "<NetDormancy.DORM_AWAKE: 1>"
+    },
+    {
+      "name": "net_priority",
+      "type": "float",
+      "val": "1.0"
+    },
+    {
+      "name": "net_update_frequency",
+      "type": "float",
+      "val": "10.0"
+    },
+    {
+      "name": "net_use_owner_relevancy",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "only_relevant_to_owner",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "options_string",
+      "type": "str",
+      "val": ""
+    },
+    {
+      "name": "pauseable",
+      "type": "bool",
+      "val": "True"
+    },
+    {
+      "name": "pc",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "pivot_offset",
+      "type": "Vector",
+      "val": "<Struct 'Vector' (0x0000025F882E1FF8) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "name": "player_controller_class",
+      "type": "BlueprintGeneratedClass",
+      "val": "<Object '/Game/Voyager/Blueprints/PlayerControllers/BP_MyPlayerControllerCover.BP_MyPlayerControllerCover_C' (0x0000025F87ABE000) Class 'BlueprintGeneratedClass'>"
+    },
+    {
+      "name": "player_state_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.PlayerState' (0x00007FF442D9DAB0) Class 'Class'>"
+    },
+    {
+      "name": "replay_spectator_player_controller_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.PlayerController' (0x00007FF442D65430) Class 'Class'>"
+    },
+    {
+      "name": "replicate_using_registered_sub_object_list",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "replicates",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "root_component",
+      "type": "NoneType",
+      "val": "None"
+    },
+    {
+      "name": "runtime_grid",
+      "type": "Name",
+      "val": "None"
+    },
+    {
+      "name": "server_stat_replicator_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.ServerStatReplicator' (0x00007FF442D7AFB0) Class 'Class'>"
+    },
+    {
+      "name": "spawn_collision_handling_method",
+      "type": "SpawnActorCollisionHandlingMethod",
+      "val": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+    },
+    {
+      "name": "spectator_class",
+      "type": "Class",
+      "val": "<Object '/Script/Engine.SpectatorPawn' (0x00007FF442DAA030) Class 'Class'>"
+    },
+    {
+      "name": "sprite_scale",
+      "type": "float",
+      "val": "1.0"
+    },
+    {
+      "name": "start_players_as_spectators",
+      "type": "bool",
+      "val": "False"
+    },
+    {
+      "name": "tags",
+      "type": "Array",
+      "val": "[]"
+    },
+    {
+      "name": "use_seamless_travel",
+      "type": "bool",
+      "val": "False"
+    }
+  ],
+  "uber_err": "Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+  "fg_err": "Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+  "ubergraph_pages": 0,
+  "ia_change_mesh_referencers": [
+    "/Game/Voyager/Blueprints/GameModes/BP_TestGameMode",
+    "/Game/Voyager/Inputs/IMC_Cover",
+    "/Game/Voyager/Inputs/IMC_Default",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys",
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant"
+  ]
+}

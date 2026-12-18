@@ -1,0 +1,37 @@
+{
+  "steps": [
+    "Capsule reset to hero hh=85.0 r=35.0",
+    "Mesh standing: loc=<Struct 'Vector' (0x0000022DC4ABA180) {x: 0.000084, y: -0.000158, z: -84.187027}> rot=<Struct 'Rotator' (0x0000022DC4ABA198) {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}> scale=1",
+    "Root scale 1.5",
+    "CDO actor scale 1.5",
+    "Saved BP_GiantPursuer",
+    "RecastNavMesh agent_radius=56 agent_height=260",
+    "Removed old pursuer",
+    "Placed standing pursuer at <Struct 'Vector' (0x0000022D7FA5C608) {x: 755.828979, y: -1740.863746, z: 263.488486}> (ground_z=133.98848628734336 world_hh=127.5 scale=<Struct 'Vector' (0x0000022D7FA5C658) {x: 1.500000, y: 1.500000, z: 1.500000}>)",
+    "Level+BP saved"
+  ],
+  "errors": [
+    "nav rebuild: type object 'NavigationSystemV1' has no attribute 'build' | 'NavigationSystemV1' object has no attribute 'build'",
+    "trace parse: HitResult: Failed to find property 'blocking_hit' for attribute 'blocking_hit' on 'HitResult' hit=<Struct 'HitResult' (0x0000022DB82DB680) {}>",
+    "nav rebuild2: type object 'NavigationSystemV1' has no attribute 'build'"
+  ],
+  "verify": {
+    "spawn": "<Struct 'Vector' (0x0000022D7FA5C608) {x: 755.828979, y: -1740.863746, z: 263.488486}>",
+    "scale": "<Struct 'Vector' (0x0000022D7FA5C658) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "mesh_rot": "<Struct 'Rotator' (0x0000022DC4ABA198) {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+    "mesh_scale": "<Struct 'Vector' (0x0000022DC4ABA1B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "cdo_mesh_rot": "<Struct 'Rotator' (0x0000022DB69D3D98) {pitch: -90.000000, yaw: 0.000000, roll: 0.000000}>",
+    "cdo_mesh_loc": "<Struct 'Vector' (0x0000022DB69D3D80) {x: 0.000084, y: -0.000158, z: -84.187027}>",
+    "cdo_mesh_scale": "<Struct 'Vector' (0x0000022DB69D3DB0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "cdo_cap": [
+      85.0,
+      35.0
+    ],
+    "nav_r": 56.0,
+    "nav_h": 260.0
+  },
+  "nav_before_rebuild": {
+    "r": 56.0,
+    "h": 260.0
+  }
+}

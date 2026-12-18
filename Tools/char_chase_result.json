@@ -1,0 +1,26 @@
+{
+  "steps": [
+    "AnimBP_Soldier set",
+    "ReceiveTick already implemented=True",
+    "tick node=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_3' (0x0000015899145280) Class 'K2Node_Event'>",
+    "tick: [('OutputDelegate', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('DeltaSeconds', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "get_controller: [('self', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "gpp: [('PlayerIndex', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "move: [('execute', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('Controller', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('Goal', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "connect tick->move -> True",
+    "connect controller->move -> True",
+    "connect pawn->goal -> True",
+    "Compile+save character=True",
+    "Removed old actor",
+    "Placed at <Struct 'Vector' (0x000001588478AB88) {x: 955.828979, y: -1640.863746, z: 253.988486}>",
+    "Level saved"
+  ],
+  "errors": [],
+  "placed": true,
+  "verify": {
+    "ai_controller": "<Object '/Script/AIModule.AIController' (0x00007FF47DBEF6B0) Class 'Class'>",
+    "mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+    "mesh_scale": "<Struct 'Vector' (0x000001589B6E65B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+    "capsule_hh": 132.0
+  }
+}

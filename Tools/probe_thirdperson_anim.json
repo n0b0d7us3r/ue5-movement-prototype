@@ -1,0 +1,90 @@
+{
+  "anims": [
+    {
+      "path": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonIdle",
+      "class": "AnimSequence",
+      "skeleton": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton.SK_MannequinCover_Skeleton",
+      "rate": 1.0,
+      "length": 2.633333444595337
+    },
+    {
+      "path": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk",
+      "class": "AnimSequence",
+      "skeleton": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton.SK_MannequinCover_Skeleton",
+      "rate": 1.0,
+      "length": 1.0
+    },
+    {
+      "path": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonRun",
+      "class": "AnimSequence",
+      "skeleton": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton.SK_MannequinCover_Skeleton",
+      "rate": 1.0,
+      "length": 0.6000000238418579
+    },
+    {
+      "path": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/BS_ThirdPerson_IdleRun",
+      "class": "BlendSpace1D",
+      "skeleton": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton.SK_MannequinCover_Skeleton",
+      "length": null,
+      "blend_sample_data": "[{animation: \"/Script/Engine.AnimSequence'/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonIdle.Anim_ThirdPersonIdle'\", sample_value: {x: 0.000000, y: 0.000000, z: 0.000000}, rate_sca"
+    },
+    {
+      "path": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover",
+      "class": "SkeletalMesh",
+      "skeleton": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton.SK_MannequinCover_Skeleton",
+      "length": null
+    },
+    {
+      "path": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover_Skeleton",
+      "class": "Skeleton",
+      "skeleton_err": "Skeleton: Failed to find property 'skeleton' for attribute 'skeleton' on 'Skeleton'",
+      "length": null
+    },
+    {
+      "path": "/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier",
+      "class": "AnimBlueprint",
+      "skeleton_err": "AnimBlueprint: Failed to find property 'skeleton' for attribute 'skeleton' on 'AnimBlueprint'",
+      "length": null
+    },
+    {
+      "path": "/Game/Voyager/Demo/ThirdPersonExample/Characters/Mannequins/Animations/ABP_Manny",
+      "class": "AnimBlueprint",
+      "skeleton_err": "AnimBlueprint: Failed to find property 'skeleton' for attribute 'skeleton' on 'AnimBlueprint'",
+      "length": null
+    },
+    {
+      "path": "/Game/Voyager/Demo/ThirdPersonExample/Characters/Mannequins/Meshes/SKM_Manny",
+      "class": "SkeletalMesh",
+      "skeleton": "/Game/Voyager/Demo/ThirdPersonExample/Characters/Mannequins/Meshes/SK_CoverUE5M.SK_CoverUE5M",
+      "length": null
+    }
+  ],
+  "errors": [],
+  "factories": [
+    "AnimBankDataFactory",
+    "AnimBankFactory",
+    "AnimBlueprintFactory",
+    "AnimBoneCompressionSettingsFactory",
+    "AnimCompositeFactory",
+    "AnimCurveCompressionSettingsFactory",
+    "AnimLayerInterfaceFactory",
+    "AnimMontageFactory",
+    "AnimSequenceConverterFactory",
+    "AnimSequenceFactory",
+    "AnimSequenceTransformProviderBlendSpaceListFactory",
+    "AnimSequenceTransformProviderLayerStackFactory",
+    "AnimSequenceTransformProviderSequenceListFactory",
+    "AnimStreamableFactory",
+    "AnimationCompressionLibraryDatabaseFactory",
+    "AnimationSharingSetupFactory",
+    "CameraAnimationSequenceFactoryNew",
+    "InterchangeAnimSequenceFactory",
+    "InterchangeAnimSequenceFactoryNode",
+    "InterchangeAnimationTrackSetFactory",
+    "InterchangeAnimationTrackSetFactoryNode",
+    "ReimportFbxAnimSequenceFactory",
+    "SubUVAnimationFactory"
+  ],
+  "has_AnimBlueprintFactory": true,
+  "has_AnimBlueprint": true
+}

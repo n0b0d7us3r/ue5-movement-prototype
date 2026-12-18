@@ -1,0 +1,30 @@
+{
+  "steps": [
+    "create_entry_point ReceiveTick -> <Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph.K2Node_Event_2' (0x000002DDA1CD3600) Class 'K2Node_Event'>",
+    "GetPlayerPawn node=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph.K2Node_CallFunction_0' (0x000002DDB6041680) Class 'K2Node_CallFunction'>",
+    "SimpleMoveToActor node=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph.K2Node_CallFunction_1' (0x000002DDB6042280) Class 'K2Node_CallFunction'>",
+    "Pins tick: [\"ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'\"]",
+    "Pins gpp: [\"ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'\"]",
+    "Pins move: [\"ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'\"]",
+    "Compiled+saved BPs",
+    "Spawned BP_GiantPursuer at <Struct 'Vector' (0x000002DD4A2A3268) {x: 955.828979, y: -1640.863746, z: 233.988486}> class=BP_GiantPursuer_C",
+    "Level saved"
+  ],
+  "errors": [
+    "exec wire: 'BlueprintGraphPin' object has no attribute 'make_link_to'",
+    "data wire: BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'\nTraceback (most recent call last):\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/wire_pursuer.py\", line 36, in get_pin\n    pn = str(p.pin_name)\n             ^^^^^^^^^^\nAttributeError: 'BlueprintGraphPin' object has no attribute 'pin_name'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/wire_pursuer.py\", line 95, in <module>\n    ret = get_pin(gpp, \"ReturnValue\")\n  File \"D:/PROJECT/VoyagerCoverWork/Tools/wire_pursuer.py\", line 38, in get_pin\n    pn = str(p.get_editor_property(\"pin_name\"))\n             ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nException: BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'\n"
+  ],
+  "pins": {
+    "tick": [
+      "ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'"
+    ],
+    "gpp": [
+      "ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'"
+    ],
+    "move": [
+      "ERR:BlueprintGraphPin: Failed to find property 'pin_name' for attribute 'pin_name' on 'BlueprintGraphPin'"
+    ]
+  },
+  "spawned": true,
+  "spawn_loc": "<Struct 'Vector' (0x000002DD4A2A3268) {x: 955.828979, y: -1640.863746, z: 233.988486}>"
+}

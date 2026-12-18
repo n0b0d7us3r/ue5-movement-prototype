@@ -1,0 +1,22 @@
+{
+  "steps": [
+    "tick=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuerAI.BP_GiantPursuerAI:EventGraph.K2Node_Event_1' (0x000001E3C8098700) Class 'K2Node_Event'>",
+    "tick pins=[('OutputDelegate', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>'), ('DeltaSeconds', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "gpp pins=[('PlayerIndex', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('ReturnValue', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "move pins=[('execute', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('Controller', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('Goal', '<EdGraphPinDirection.EGPD_INPUT: 0>'), ('then', '<EdGraphPinDirection.EGPD_OUTPUT: 1>')]",
+    "then=then exec=execute ret=ReturnValue goal=Goal ctrl=Controller",
+    "connect Tick.then->Move.execute -> True",
+    "connect Pawn->Goal -> True",
+    "Saved",
+    "Found in level: [{'label': 'BP_GiantPursuer', 'class': 'BP_GiantPursuer_C', 'loc': \"<Struct 'Vector' (0x000001E386A92E08) {x: 955.828979, y: -1640.863746, z: 233.988486}>\", 'scale': \"<Struct 'Vector' (0x000001E386A92E08) {x: 1.500000, y: 1.500000, z: 1.500000}>\"}]"
+  ],
+  "errors": [],
+  "level_actors": [
+    {
+      "label": "BP_GiantPursuer",
+      "class": "BP_GiantPursuer_C",
+      "loc": "<Struct 'Vector' (0x000001E386A92E08) {x: 955.828979, y: -1640.863746, z: 233.988486}>",
+      "scale": "<Struct 'Vector' (0x000001E386A92E08) {x: 1.500000, y: 1.500000, z: 1.500000}>"
+    }
+  ]
+}

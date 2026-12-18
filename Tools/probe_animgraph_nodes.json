@@ -1,0 +1,38 @@
+{
+  "steps": [],
+  "errors": [],
+  "nodes": [],
+  "refs": {
+    "BlendSpace Player": null,
+    "BlendSpacePlayer": null,
+    "AnimGraphNode_BlendSpacePlayer": null,
+    "Play Blend Space": null,
+    "Sequence Player": null,
+    "Play Animation": null,
+    "AnimGraphNode_SequencePlayer": null,
+    "Output Pose": null,
+    "Result": null,
+    "Sink": null,
+    "Get Pawn Owner": null,
+    "Try Get Pawn Owner": null,
+    "Get Owning Actor": null,
+    "Get Velocity": null,
+    "VSize": null,
+    "VectorLength": null,
+    "Event Blueprint Update Animation": null,
+    "BlueprintUpdateAnimation": null,
+    "EG:Event Blueprint Update Animation": null,
+    "EG:BlueprintUpdateAnimation": null,
+    "EG:TryGetPawnOwner": null,
+    "EG:Try Get Pawn Owner": null
+  },
+  "has_bs_class": "<Object '/Script/AnimGraph.AnimGraphNode_BlendSpacePlayer' (0x00007FF4604099B0) Class 'Class'>",
+  "types": {
+    "real:double": "None",
+    "real:float": "None",
+    "float": "None",
+    "double": "None",
+    "bool": "None",
+    "struct:/Script/CoreUObject.Vector": "None"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "pawn_class": "BP_GiantPursuer_C",
+  "ai": "<Object '/Script/AIModule.AIController' (0x00007FF3F939F6B0) Class 'Class'>",
+  "mesh": "/Game/Voyager/Demo/Meshes/UE4_Mannequin/SK_MannequinCover.SK_MannequinCover",
+  "mesh_scale": "<Struct 'Vector' (0x0000024DA64465B0) {x: 1.500000, y: 1.500000, z: 1.500000}>",
+  "capsule_hh": 132.0,
+  "actors": [
+    {
+      "label": "BP_GiantPursuer",
+      "class": "BP_GiantPursuer_C",
+      "loc": "<Struct 'Vector' (0x0000024D5B282B88) {x: 955.828979, y: -1640.863746, z: 253.988486}>"
+    }
+  ],
+  "ai_bp_exists": false
+}

@@ -1,0 +1,99 @@
+{
+  "steps": [
+    "tick=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_Event_0' (0x000001FE97121680) Class 'K2Node_Event'>",
+    "gpp=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_10' (0x000001FEA5C1E400) Class 'K2Node_CallFunction'> get_self=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_11' (0x000001FEA5C60900) Class 'K2Node_CallFunction'> get_goal=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_12' (0x000001FEA5C60F00) Class 'K2Node_CallFunction'> sub=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_PromotableOperator_1' (0x000001FEA5C61500) Class 'K2Node_PromotableOperator'> norm=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_13' (0x000001FEA5C61F80) Class 'K2Node_CallFunction'> ami=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_14' (0x000001FEA5C62700) Class 'K2Node_CallFunction'> move=<Object '/Game/Voyager/Blueprints/Characters/BP_GiantPursuer.BP_GiantPursuer:EventGraph.K2Node_CallFunction_16' (0x000001FEA5C64380) Class 'K2Node_CallFunction'>",
+    "connect tick->ami -> True",
+    "connect ami->move -> True",
+    "set PlayerIndex=0",
+    "connect pawn->get_goal.self -> True",
+    "connect goal->sub.A -> True",
+    "connect self->sub.B -> True",
+    "connect sub->norm -> True",
+    "set norm.tol=0.0001",
+    "connect norm->dir -> True",
+    "set ami.scale=1.0",
+    "set ami.force=false",
+    "connect ctrl->move -> True",
+    "connect pawn->move.Goal -> True",
+    "compile=True saved=True",
+    "chain=['AddMovementInput', 'SimpleMoveToActor'] ami_dir_ok=True",
+    "Bounds restored {'loc': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0], 'x': 13873.423828125, 'y': 12502.44140625, 'z': 1875.3399658203125}",
+    "Spawned <Struct 'Vector' (0x000001FE44A9F948) {x: 705.828979, y: -1790.863746, z: 220.988486}>",
+    "PASS=True has_ami=True dir=True bounds_ok=True nav_move=True"
+  ],
+  "errors": [],
+  "verify": {
+    "ami_dir_links": [
+      "Normalize.ReturnValue"
+    ],
+    "ami_scale": "1.0",
+    "tick_chain": [
+      "AddMovementInput",
+      "SimpleMoveToActor"
+    ],
+    "ami_dir_ok": true,
+    "bounds": {
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "x": 13873.423828125,
+      "y": 12502.44140625,
+      "z": 1875.3399658203125
+    },
+    "spawn": [
+      705.828979492188,
+      -1790.863746335971,
+      220.98848628734336
+    ],
+    "speed": 161.0,
+    "rate": 0.6324999928474426,
+    "orient": true,
+    "anim": "/Game/Voyager/Demo/Animations/Soldier/ThirdPerson/Anim_ThirdPersonWalk.Anim_ThirdPersonWalk"
+  },
+  "pins": {
+    "gpp": [
+      "PlayerIndex",
+      "ReturnValue"
+    ],
+    "get_self": [
+      "self",
+      "ReturnValue"
+    ],
+    "get_goal": [
+      "self",
+      "ReturnValue"
+    ],
+    "sub": [
+      "A",
+      "B",
+      "ReturnValue"
+    ],
+    "norm": [
+      "A",
+      "Tolerance",
+      "ReturnValue"
+    ],
+    "ami": [
+      "execute",
+      "self",
+      "WorldDirection",
+      "ScaleValue",
+      "bForce",
+      "then"
+    ],
+    "move": [
+      "execute",
+      "Controller",
+      "Goal",
+      "then"
+    ]
+  },
+  "pass": true
+}

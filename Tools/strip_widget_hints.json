@@ -1,0 +1,157 @@
+{
+  "widgets": {
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys": {
+      "cdo": "<Object '/Game/Voyager/Blueprints/WidgetBP/WB_GameKeys.Default__WB_GameKeys_C' (0x000001EC89DD9600) Class 'WB_GameKeys_C'>",
+      "attrs": [
+        {
+          "name": "input_keys_vertical_box",
+          "val": "None"
+        },
+        {
+          "name": "stop_action",
+          "val": "False"
+        },
+        {
+          "name": "tool_tip_text",
+          "val": ""
+        },
+        {
+          "name": "tool_tip_widget",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_1",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_10",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_11",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_12",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_13",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_14",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_2",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_3",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_4",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_5",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_6",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_7",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_8",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_9",
+          "val": "None"
+        }
+      ],
+      "tree_err": "WB_GameKeys_C: Failed to find property 'widget_tree' for attribute 'widget_tree' on 'WB_GameKeys_C'"
+    },
+    "/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant": {
+      "cdo": "<Object '/Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant.Default__WB_GameKeysImportant_C' (0x000001EC89DDEA00) Class 'WB_GameKeysImportant_C'>",
+      "attrs": [
+        {
+          "name": "input_keys_vertical_box",
+          "val": "None"
+        },
+        {
+          "name": "stop_action",
+          "val": "False"
+        },
+        {
+          "name": "tool_tip_text",
+          "val": ""
+        },
+        {
+          "name": "tool_tip_widget",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_1",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_10",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_2",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_3",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_4",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_5",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_6",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_7",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_8",
+          "val": "None"
+        },
+        {
+          "name": "wb_enhanced_input_indicator_9",
+          "val": "None"
+        }
+      ],
+      "tree_err": "WB_GameKeysImportant_C: Failed to find property 'widget_tree' for attribute 'widget_tree' on 'WB_GameKeysImportant_C'"
+    }
+  },
+  "errors": [],
+  "actions": [
+    "Probed /Game/Voyager/Blueprints/WidgetBP/WB_GameKeys attrs=19",
+    "Probed /Game/Voyager/Blueprints/WidgetBP/WB_GameKeysImportant attrs=15"
+  ]
+}

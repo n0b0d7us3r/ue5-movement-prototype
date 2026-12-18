@@ -1,0 +1,58 @@
+{
+  "test": [],
+  "work": [
+    {
+      "class": "NavMeshBoundsVolume",
+      "label": "NavMesh",
+      "loc": [
+        655.828979492188,
+        -1740.863746335971,
+        233.98848628734336
+      ],
+      "scale": [
+        40.0,
+        40.0,
+        20.0
+      ]
+    },
+    {
+      "class": "RecastNavMesh",
+      "label": "RecastNavMesh0",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "errors": [],
+  "builder": {
+    "builder": "<Object '/Game/Voyager/Demo/Levels/LevelCover.LevelCover:PersistentLevel.NavMesh.CubeBuilder_1' (0x000001FBC8C42400) Class 'CubeBuilder'>",
+    "x": 400.0,
+    "y": 400.0,
+    "z": 200.0
+  },
+  "navsys_methods": [
+    "default_agent_name",
+    "get_navigation_system",
+    "get_random_location_in_navigable_radius",
+    "get_random_point_in_navigable_radius",
+    "is_navigation_being_built",
+    "is_navigation_being_built_or_locked",
+    "navigation_raycast",
+    "on_navigation_bounds_updated",
+    "on_navigation_generation_finished_delegate",
+    "project_point_to_navigation",
+    "register_navigation_invoker",
+    "reset_max_simultaneous_tile_generation_jobs_count",
+    "set_max_simultaneous_tile_generation_jobs_count",
+    "unregister_navigation_invoker"
+  ],
+  "navsys_static": [],
+  "main_nav_err": "type object 'NavigationSystemV1' has no attribute 'get_main_nav_data'"
+}

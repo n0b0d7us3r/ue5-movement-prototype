@@ -1,0 +1,42 @@
+{
+  "actors": [
+    {
+      "label": "PursuerPatrol_0",
+      "loc": "<Struct 'Vector' (0x000001DEFD29F218) {x: 1405.828979, y: -1740.863746, z: 220.988486}>",
+      "class": "TargetPoint"
+    },
+    {
+      "label": "PursuerPatrol_1",
+      "loc": "<Struct 'Vector' (0x000001DEFD29F218) {x: 755.828979, y: -1090.863746, z: 220.988486}>",
+      "class": "TargetPoint"
+    },
+    {
+      "label": "PursuerPatrol_2",
+      "loc": "<Struct 'Vector' (0x000001DEFD29F218) {x: 105.828979, y: -1740.863746, z: 220.988486}>",
+      "class": "TargetPoint"
+    },
+    {
+      "label": "PursuerPatrol_3",
+      "loc": "<Struct 'Vector' (0x000001DEFD29F218) {x: 755.828979, y: -2390.863746, z: 220.988486}>",
+      "class": "TargetPoint"
+    },
+    {
+      "label": "BP_GiantPursuer",
+      "loc": "<Struct 'Vector' (0x000001DEFD29F218) {x: 755.828979, y: -1740.863746, z: 220.988486}>",
+      "class": "BP_GiantPursuer_C"
+    }
+  ],
+  "ami_chain": [
+    "Add Actor World Rotation",
+    "AddMovementInput"
+  ],
+  "pass": true,
+  "cdo": {
+    "speed": 420.0,
+    "orient": false,
+    "ctrl_yaw": false,
+    "anim": "<Object '/Game/Voyager/Demo/Animations/Soldier/AnimBP_Soldier.AnimBP_Soldier_C' (0x000001DF3F46B600) Class 'AnimBlueprintGeneratedClass'>",
+    "mesh_pitch": 0.0,
+    "mesh_scale": "<Struct 'Vector' (0x000001DF5728C9B0) {x: 1.500000, y: 1.500000, z: 1.500000}>"
+  }
+}
