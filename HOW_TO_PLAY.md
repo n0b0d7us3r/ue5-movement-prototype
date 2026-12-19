@@ -1,12 +1,11 @@
-# VoyagerCoverWork — рабочая копия
+# Gameplay Core Prototype
 
-Базис: копия `VoyagerCoverTest` (Voyager Cover System).  
-CoverPursuit и эталон `VoyagerCoverTest` **не** меняются.
+Прототип укрытия, движения и преследования на крышах.
 
 ## Открыть
 
-`D:\PROJECT\VoyagerCoverWork\VoyagerCoverWork.uproject` → UE 5.9  
-Карта: `/Game/Voyager/Demo/Levels/LevelCover` → Play
+`D:\PROJECT\gameplay-core-prototype\GameplayCorePrototype.uproject` → UE 5.9  
+Карта: `/Game/GameplayCorePrototype/Demo/Levels/LevelCover` → Play
 
 ## Локация
 
@@ -47,7 +46,7 @@ CoverPursuit и эталон `VoyagerCoverTest` **не** меняются.
 - тело и капсула используют физический материал металла `PM_Metal`
 - попадание пули по преследователю даёт искры `P_Sparks` и звук `SCue_Impt_Bullet_Metal`; пуля рикошетит один раз и уничтожается при следующем попадании
 
-Ассет: `/Game/Voyager/Blueprints/Characters/BP_GiantPursuer`
+Ассет: `/Game/GameplayCorePrototype/Blueprints/Characters/BP_GiantPursuer`
 
 Звук укрытия отключён (`PlaySound2D` в `BP_ActionCover` / `BP_MainCharCoverParent`).
 
